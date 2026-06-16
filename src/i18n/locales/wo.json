@@ -1,0 +1,205 @@
+{
+  "common": {
+    "appName": "Patrimoine Mouride",
+    "loading": "Mi ngi yeb...",
+    "error": "Njuumte am na",
+    "retry": "Jëf woon",
+    "back": "Dellu",
+    "close": "Tëj",
+    "share": "Waral",
+    "offline": "Connecté woon",
+    "online": "Connecté"
+  },
+  "nav": {
+    "home": "Accueil",
+    "sites": "Yoon yi",
+    "map": "Carte",
+    "scan": "Scanner",
+    "about": "Ci sunu xët",
+    "language": "Làkk"
+  },
+  "home": {
+    "hero": {
+      "title": "Patrimoine Mouride",
+      "subtitle": "Xool yoon yu xam-xam ak diine yu Muridiyya — ci kanam walla ci kër"
+    },
+    "ctaScan": "Scanner QR code bi",
+    "stats": {
+      "sites": "Yoon yu xam-xam",
+      "objects": "Njëkël yu xam",
+      "languages": "Làkk yi"
+    },
+    "sites": "Yoon yi",
+    "featured": "Xool yi",
+    "startExploring": "Xool ci internet",
+    "features": {
+      "title": "Ñaari yoon ngir xool",
+      "qr": {
+        "title": "Xool ci kanam",
+        "description": "Scanner QR code yi ci yoon ngir xool xam-xam yu bari."
+      },
+      "map": {
+        "title": "Xool ci kër",
+        "description": "Xool yoon yi ci kër ak carte bi."
+      },
+      "offline": {
+        "title": "Connecté woon",
+        "description": "Ànd ak patrimoine bi connecté woon."
+      }
+    },
+    "finalCta": {
+      "title": "Xool patrimoine Muridiyya bi",
+      "subtitle": "Xool yoon yi ci internet walla lëk jëm ci Tuubaa.",
+      "primary": "Xool yoon yi",
+      "secondary": "Ubbi carte bi",
+      "admin": "Admin (démo)"
+    }
+  },
+  "sites": {
+    "title": "Yoon yu xam-xam",
+    "subtitle": "Ñett yoon yu mag yu Muridiyya ci Tuubaa",
+    "filter": {
+      "all": "Yépp",
+      "mosquée": "Jàmano yi",
+      "musée": "Musée yi",
+      "bibliothèque": "Librairie yi"
+    },
+    "objectCount": "{{count}} njëkël",
+    "objectCount_plural": "{{count}} njëkël",
+    "explore": "Xool yoon bi",
+    "visitOnsite": "Lëk jëm bi",
+    "visitOnline": "Xool ci internet"
+  },
+  "object": {
+    "description": "Xibaar",
+    "historicalContext": "Taarix bi",
+    "type": "Dëkk-dëkk",
+    "site": "Yoon",
+    "period": "Waktu",
+    "style": "Style architecture",
+    "location": "Àtte",
+    "playAudio": "Dégël guide audio bi",
+    "pauseAudio": "Tëgël",
+    "qr": "QR code bu njëkël bi",
+    "related": "Xool itam",
+    "ar": "Xool ci réalité augmentée",
+    "share": "Waral",
+    "types": {
+      "lieu": "Kaw",
+      "objet": "Njëkël",
+      "mausolée": "Pemb",
+      "manuscrit": "Bind",
+      "architecture": "Kër",
+      "espace": "Kaw"
+    }
+  },
+  "map": {
+    "title": "Carte yu yoon Mouride yi",
+    "subtitle": "Tuubaa — Dëkk bu sell bu Muridiyya",
+    "filter": {
+      "all": "Yoon yépp",
+      "mosquée": "Jàmano yi",
+      "musée": "Musée yi",
+      "bibliothèque": "Librairie yi"
+    },
+    "clickPin": "Dëkk ci marqueur ngir xam",
+    "viewObject": "Xool",
+    "viewSite": "Xool yoon bi"
+  },
+  "about": {
+    "title": "Ci sunu xët",
+    "intro": "Patrimoine Mouride mooy benn plateforme ngir xool yoon yu xam-xam ak diine yu Muridiyya — ci kanam (QR codes) walla ci internet (carte).",
+    "projectTitle": "Projet bi",
+    "projectCopy": "Patrimoine Mouride mooy benn plateforme numérique ngir yëgël ak dëkkante xam-xam yi ak yoon yu diine yu Muridiyya — ci kanam (QR codes) walla ci internet (navigation virtuelle).",
+    "sitesTitle": "Yoon yi",
+    "organizersTitle": "Yëgël projet bi",
+    "organizers": "Musée islamique Al Khadimi · Maison du Patrimoine Cheikh Ahmadou Bamba",
+    "featuresTitle": "Jëf yi",
+    "featureQR": "Scanner QR codes ci kanam ngir xool xam-xam.",
+    "featureAudio": "Guide audio ci français, anglais ak wolof.",
+    "featureOffline": "Connecté woon ngir xool connecté woon.",
+    "featureMap": "Carte interactive yu yoon Tuubaa.",
+    "contactTitle": "Contact",
+    "contactCopy": "Bu la am laaj walla bokk, dëgg Maison du Patrimoine Cheikh Ahmadou Bamba."
+  },
+  "scanner": {
+    "title": "Scanner QR code bi",
+    "instruction": "Jox caméra bi ci QR code bu yoon walla njëkël bi",
+    "manualEntry": "Bind ci loxo",
+    "demoCodes": "Codes démo",
+    "status": {
+      "initializing": "Caméra mi ngi tàmbali…",
+      "scanning": "Jox caméra bi ci QR code bi",
+      "stopped": "Scanner bi tëgël",
+      "error": "Manul tàmbali scanner bi"
+    },
+    "permissionHint": "Jox caméra bi dëgg ngir scanner QR codes",
+    "permissionDenied": "Dëgg caméra bi bëgg woon",
+    "noCamera": "Caméra amul",
+    "invalidCode": "Code bu baax woon"
+  },
+  "audio": {
+    "speed": "Yëgël",
+    "volume": "Topp",
+    "download": "Jënd",
+    "progress": "Progression audio",
+    "loading": "Audio mi ngi yeb",
+    "error": "Njuumte ci lecture",
+    "selectMode": "Tàn dëkk-dëkk audio :",
+    "professional": "Professionnel",
+    "synthetic": "Wax synthèse",
+    "professionalGuide": "Guide audio",
+    "ttsNote": "Wax bi moo jàpp description bu njëkël bi."
+  },
+  "accessibility": {
+    "skipToContent": "Dem ci contenu bi",
+    "openMenu": "Ubbi menu bi",
+    "closeMenu": "Tëj menu bi",
+    "currentPage": "Xët bu noppi"
+  },
+  "errors": {
+    "network": "Njuumte ci connexion",
+    "notFound": "Contenu gis woon",
+    "unknown": "Njuumte bu xamul"
+  },
+  "pwa": {
+    "installTitle": "Jàppël Patrimoine Mouride ci écran d'accueil bi",
+    "ios": {
+      "step1": "Dëkk icône partage bi ci yëgël Safari.",
+      "step2": "Tàn \"Ajouter à l'écran d'accueil\".",
+      "step3": "Dëgg ak \"Ajouter\".",
+      "ok": "Xam na"
+    },
+    "android": {
+      "hint": "Dëkk \"Installer\" ngir jàppël appli bi.",
+      "install": "Installer"
+    }
+  },
+  "ar": {
+    "title": "Xool ci réalité augmentée",
+    "modelLabel": "Modèle virtuel",
+    "models": {
+      "cube": "Cube",
+      "sphere": "Sphère",
+      "torus": "Nœud"
+    },
+    "capture": "Jël foto",
+    "preview": "Xool",
+    "share": "Waral",
+    "reset": "Tàmbali",
+    "previewAlt": "Xool AR",
+    "note": "Prototype AR. Version bu mag bi am na modèles 3D yu architecture mouride.",
+    "shareText": "Xool yoon bu patrimoine mouride bi ci réalité augmentée!"
+  },
+  "tts": {
+    "readAloud": "Wax ci kanam",
+    "audioDescription": "Description audio",
+    "speaking": "Mi ngi wax...",
+    "play": "Tàmbali",
+    "pause": "Tëgël",
+    "stop": "Jeex",
+    "speed": "Yëgël",
+    "volume": "Topp",
+    "notSupported": "Synthèse vocale supporté woon ci navigateur bii"
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 100 400 400"><defs><style>text{font-family:Georgia,serif;}</style></defs>
+    <!-- Marble floor -->
+    <rect width="400" height="400" fill="#d4e8d4"/>
+    <!-- Ceiling -->
+    <rect width="800" height="40" fill="#0f2218"/>
+    <!-- Columns and arches -->
+    <rect x="-14" y="40" width="28" height="400" fill="#f5efe0"/>
+              <rect x="-16" y="30" width="32" height="15" fill="#c9a84c" opacity="0.7"/><rect x="119.33333333333334" y="40" width="28" height="400" fill="#f5efe0"/>
+              <rect x="117.33333333333334" y="30" width="32" height="15" fill="#c9a84c" opacity="0.7"/><rect x="252.66666666666669" y="40" width="28" height="400" fill="#f5efe0"/>
+              <rect x="250.66666666666669" y="30" width="32" height="15" fill="#c9a84c" opacity="0.7"/><rect x="386" y="40" width="28" height="400" fill="#f5efe0"/>
+              <rect x="384" y="30" width="32" height="15" fill="#c9a84c" opacity="0.7"/><rect x="519.3333333333334" y="40" width="28" height="400" fill="#f5efe0"/>
+              <rect x="517.3333333333334" y="30" width="32" height="15" fill="#c9a84c" opacity="0.7"/><rect x="652.6666666666667" y="40" width="28" height="400" fill="#f5efe0"/>
+              <rect x="650.6666666666667" y="30" width="32" height="15" fill="#c9a84c" opacity="0.7"/><rect x="786" y="40" width="28" height="400" fill="#f5efe0"/>
+              <rect x="784" y="30" width="32" height="15" fill="#c9a84c" opacity="0.7"/>
+    <!-- Arches between columns -->
+    <path d="M 14 250 A 60.00000000000001 125 0 0 1 119.33333333333334 250 Z" fill="#1a5c38" opacity="0.25"/><path d="M 147.33333333333334 250 A 60.00000000000001 125 0 0 1 252.66666666666669 250 Z" fill="#1a5c38" opacity="0.25"/><path d="M 280.6666666666667 250 A 60.00000000000001 125 0 0 1 386 250 Z" fill="#1a5c38" opacity="0.25"/><path d="M 414 250 A 60.00000000000001 125 0 0 1 519.3333333333334 250 Z" fill="#1a5c38" opacity="0.25"/><path d="M 547.3333333333334 250 A 60.00000000000001 125 0 0 1 652.6666666666667 250 Z" fill="#1a5c38" opacity="0.25"/><path d="M 680.6666666666667 250 A 60.00000000000001 125 0 0 1 786 250 Z" fill="#1a5c38" opacity="0.25"/>
+    <!-- Blue marble floor pattern -->
+    <rect x="0" y="440" width="100" height="60" fill="#7db8a4" opacity="0.4"/><rect x="100" y="440" width="100" height="60" fill="#5a9080" opacity="0.4"/><rect x="200" y="440" width="100" height="60" fill="#7db8a4" opacity="0.4"/><rect x="300" y="440" width="100" height="60" fill="#5a9080" opacity="0.4"/><rect x="400" y="440" width="100" height="60" fill="#7db8a4" opacity="0.4"/><rect x="500" y="440" width="100" height="60" fill="#5a9080" opacity="0.4"/><rect x="600" y="440" width="100" height="60" fill="#7db8a4" opacity="0.4"/><rect x="700" y="440" width="100" height="60" fill="#5a9080" opacity="0.4"/>
+    <!-- Central chandelier suggestion -->
+    <polygon points="400.0,90.0 405.4,112.1 424.7,100.3 412.9,119.6 435.0,125.0 412.9,130.4 424.7,149.7 405.4,137.9 400.0,160.0 394.6,137.9 375.3,149.7 387.1,130.4 365.0,125.0 387.1,119.6 375.3,100.3 394.6,112.1" fill="#c9a84c" opacity="0.5"/>
+    <circle cx="400" cy="125" r="12" fill="#c9a84c" opacity="0.4"/>
+    <rect x="10" y="10" width="780" height="480" fill="none" stroke="#c9a84c" stroke-width="2.5" opacity="0.5"/>
+          <rect x="16" y="16" width="768" height="468" fill="none" stroke="#c9a84c" stroke-width="1" opacity="0.3"/>
+          <polygon points="25.0,15.0 26.9,20.4 32.1,17.9 29.6,23.1 35.0,25.0 29.6,26.9 32.1,32.1 26.9,29.6 25.0,35.0 23.1,29.6 17.9,32.1 20.4,26.9 15.0,25.0 20.4,23.1 17.9,17.9 23.1,20.4" fill="#c9a84c" opacity="0.6"/><polygon points="775.0,15.0 776.9,20.4 782.1,17.9 779.6,23.1 785.0,25.0 779.6,26.9 782.1,32.1 776.9,29.6 775.0,35.0 773.1,29.6 767.9,32.1 770.4,26.9 765.0,25.0 770.4,23.1 767.9,17.9 773.1,20.4" fill="#c9a84c" opacity="0.6"/><polygon points="25.0,465.0 26.9,470.4 32.1,467.9 29.6,473.1 35.0,475.0 29.6,476.9 32.1,482.1 26.9,479.6 25.0,485.0 23.1,479.6 17.9,482.1 20.4,476.9 15.0,475.0 20.4,473.1 17.9,467.9 23.1,470.4" fill="#c9a84c" opacity="0.6"/><polygon points="775.0,465.0 776.9,470.4 782.1,467.9 779.6,473.1 785.0,475.0 779.6,476.9 782.1,482.1 776.9,479.6 775.0,485.0 773.1,479.6 767.9,482.1 770.4,476.9 765.0,475.0 770.4,473.1 767.9,467.9 773.1,470.4" fill="#c9a84c" opacity="0.6"/>
+    <rect x="0" y="440" width="800" height="60" fill="#0f2218" opacity="0.75"/>
+          <text x="400" y="464" text-anchor="middle" fill="#c9a84c" font-size="16" font-weight="bold">Intérieur de la Mosquée</text>
+          <text x="400" y="484" text-anchor="middle" fill="#f5efe0" font-size="12" opacity="0.85">Marbre bleu · Albâtre · Colonnes décorées</text>
+  </svg>

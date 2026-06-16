@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="gold-gradient">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="50%" style="stop-color:#FFA500"/>
+      <stop offset="100%" style="stop-color:#DAA520"/>
+    </radialGradient>
+    <linearGradient id="earring-shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFED4E"/>
+      <stop offset="50%" style="stop-color:#FFD700"/>
+      <stop offset="100%" style="stop-color:#B8860B"/>
+    </linearGradient>
+    <filter id="metallic-glow">
+      <feGaussianBlur stdDeviation="3"/>
+      <feColorMatrix type="saturate" values="1.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#8B4513"/>
+  
+  <!-- Left Earring -->
+  <g id="left-earring" transform="translate(100, 200)">
+    <!-- Hook/attachment -->
+    <path d="M 0,0 Q 5,-15 0,-25" 
+          fill="none" stroke="url(#earring-shine)" stroke-width="5" 
+          stroke-linecap="round"/>
+    
+    <!-- Main circular hoop -->
+    <circle cx="0" cy="0" r="65" 
+            fill="none" stroke="url(#earring-shine)" 
+            stroke-width="12" filter="url(#metallic-glow)"/>
+    
+    <!-- Inner decorative circle -->
+    <circle cx="0" cy="0" r="57" 
+            fill="none" stroke="#B8860B" stroke-width="2"/>
+    
+    <!-- Outer decorative circle -->
+    <circle cx="0" cy="0" r="73" 
+            fill="none" stroke="#B8860B" stroke-width="1.5" opacity="0.6"/>
+    
+    <!-- Decorative patterns - traditional Fulani motifs -->
+    <!-- Triangular pendants around the hoop -->
+    <g id="pendants-left">
+      <path d="M 0,65 L -8,85 L 8,85 Z" fill="url(#gold-gradient)" stroke="#8B6914" stroke-width="1.5"/>
+      <circle cx="0" cy="88" r="3" fill="#DC2626"/>
+      
+      <path d="M 46,46 L 52,62 L 40,56 Z" fill="url(#gold-gradient)" stroke="#8B6914" stroke-width="1.5"/>
+      <circle cx="45" cy="63" r="2.5" fill="#DC2626"/>
+      
+      <path d="M -46,46 L -40,56 L -52,62 Z" fill="url(#gold-gradient)" stroke="#8B6914" stroke-width="1.5"/>
+      <circle cx="-45" cy="63" r="2.5" fill="#DC2626"/>
+    </g>
+    
+    <!-- Granulation technique (small gold beads) -->
+    <g id="granulation-left" fill="#FFD700">
+      <circle cx="20" cy="-62" r="2"/>
+      <circle cx="-20" cy="-62" r="2"/>
+      <circle cx="62" cy="20" r="2"/>
+      <circle cx="62" cy="-20" r="2"/>
+      <circle cx="-62" cy="20" r="2"/>
+      <circle cx="-62" cy="-20" r="2"/>
+    </g>
+    
+    <!-- Spiral wire decoration -->
+    <g id="spiral-wire" fill="none" stroke="#B8860B" stroke-width="1.5" opacity="0.7">
+      <path d="M 0,-65 Q 10,-55 0,-45"/>
+      <path d="M 65,0 Q 55,10 45,0"/>
+      <path d="M -65,0 Q -55,10 -45,0"/>
+    </g>
+    
+    <!-- Highlights -->
+    <circle cx="-25" cy="-25" r="8" fill="#FFFACD" opacity="0.5"/>
+  </g>
+  
+  <!-- Right Earring (mirror) -->
+  <g id="right-earring" transform="translate(300, 200)">
+    <!-- Hook/attachment -->
+    <path d="M 0,0 Q 5,-15 0,-25" 
+          fill="none" stroke="url(#earring-shine)" stroke-width="5" 
+          stroke-linecap="round"/>
+    
+    <!-- Main circular hoop -->
+    <circle cx="0" cy="0" r="65" 
+            fill="none" stroke="url(#earring-shine)" 
+            stroke-width="12" filter="url(#metallic-glow)"/>
+    
+    <!-- Inner decorative circle -->
+    <circle cx="0" cy="0" r="57" 
+            fill="none" stroke="#B8860B" stroke-width="2"/>
+    
+    <!-- Outer decorative circle -->
+    <circle cx="0" cy="0" r="73" 
+            fill="none" stroke="#B8860B" stroke-width="1.5" opacity="0.6"/>
+    
+    <!-- Decorative patterns - traditional Fulani motifs -->
+    <g id="pendants-right">
+      <path d="M 0,65 L -8,85 L 8,85 Z" fill="url(#gold-gradient)" stroke="#8B6914" stroke-width="1.5"/>
+      <circle cx="0" cy="88" r="3" fill="#DC2626"/>
+      
+      <path d="M 46,46 L 52,62 L 40,56 Z" fill="url(#gold-gradient)" stroke="#8B6914" stroke-width="1.5"/>
+      <circle cx="45" cy="63" r="2.5" fill="#DC2626"/>
+      
+      <path d="M -46,46 L -40,56 L -52,62 Z" fill="url(#gold-gradient)" stroke="#8B6914" stroke-width="1.5"/>
+      <circle cx="-45" cy="63" r="2.5" fill="#DC2626"/>
+    </g>
+    
+    <!-- Granulation technique -->
+    <g id="granulation-right" fill="#FFD700">
+      <circle cx="20" cy="-62" r="2"/>
+      <circle cx="-20" cy="-62" r="2"/>
+      <circle cx="62" cy="20" r="2"/>
+      <circle cx="62" cy="-20" r="2"/>
+      <circle cx="-62" cy="20" r="2"/>
+      <circle cx="-62" cy="-20" r="2"/>
+    </g>
+    
+    <!-- Spiral wire decoration -->
+    <g id="spiral-wire-r" fill="none" stroke="#B8860B" stroke-width="1.5" opacity="0.7">
+      <path d="M 0,-65 Q 10,-55 0,-45"/>
+      <path d="M 65,0 Q 55,10 45,0"/>
+      <path d="M -65,0 Q -55,10 -45,0"/>
+    </g>
+    
+    <!-- Highlights -->
+    <circle cx="-25" cy="-25" r="8" fill="#FFFACD" opacity="0.5"/>
+  </g>
+  
+  <!-- Shadows -->
+  <ellipse cx="100" cy="280" rx="25" ry="6" fill="#000" opacity="0.2"/>
+  <ellipse cx="300" cy="280" rx="25" ry="6" fill="#000" opacity="0.2"/>
+  
+  <!-- Title -->
+  <text x="200" y="370" text-anchor="middle" fill="white" 
+        font-family="Georgia, serif" font-size="32" font-weight="bold">
+    Boucles d'Oreille Peule
+  </text>
+  <text x="200" y="402" text-anchor="middle" fill="white" 
+        font-family="Arial, sans-serif" font-size="18" opacity="0.95">
+    Afrique de l'Ouest • XIXe-XXe siècle
+  </text>
+  <text x="200" y="430" text-anchor="middle" fill="white" 
+        font-family="Arial, sans-serif" font-size="14" opacity="0.8" font-style="italic">
+    (Or et techniques de granulation)
+  </text>
+</svg>

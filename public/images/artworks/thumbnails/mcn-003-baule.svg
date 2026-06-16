@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <radialGradient id="baule-bg">
+      <stop offset="0%" style="stop-color:#FBBF24"/>
+      <stop offset="50%" style="stop-color:#F59E0B"/>
+      <stop offset="100%" style="stop-color:#D97706"/>
+    </radialGradient>
+    <linearGradient id="baule-wood" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#A0522D"/>
+      <stop offset="50%" style="stop-color:#8B4513"/>
+      <stop offset="100%" style="stop-color:#654321"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#baule-bg)"/>
+  
+  <!-- Baule mask - known for refined features and elaborate hairstyles -->
+  <g id="baule-mask">
+    <!-- Elaborate coiffure (hairstyle) - distinctive Baule feature -->
+    <g id="hairstyle">
+      <ellipse cx="200" cy="120" rx="80" ry="40" fill="#1C1917"/>
+      <path d="M150,120 Q140,110 145,100 Q155,95 165,100 Q175,105 180,110" 
+            fill="#000" stroke="#1C1917" stroke-width="2"/>
+      <path d="M250,120 Q260,110 255,100 Q245,95 235,100 Q225,105 220,110" 
+            fill="#000" stroke="#1C1917" stroke-width="2"/>
+      
+      <!-- Hair lines/patterns -->
+      <line x1="165" y1="115" x2="175" y2="105" stroke="#2D1B00" stroke-width="2"/>
+      <line x1="180" y1="115" x2="185" y2="105" stroke="#2D1B00" stroke-width="2"/>
+      <line x1="195" y1="115" x2="200" y2="100" stroke="#2D1B00" stroke-width="2"/>
+      <line x1="215" y1="115" x2="215" y2="105" stroke="#2D1B00" stroke-width="2"/>
+      <line x1="225" y1="115" x2="225" y2="105" stroke="#2D1B00" stroke-width="2"/>
+      
+      <!-- Decorative crest -->
+      <path d="M185,95 L195,80 L205,95" fill="none" stroke="#000" stroke-width="3"/>
+      <circle cx="195" cy="82" r="5" fill="#DC2626"/>
+    </g>
+    
+    <!-- Face - oval with smooth, refined features -->
+    <ellipse cx="200" cy="230" rx="88" ry="120" fill="url(#baule-wood)" stroke="#1C1917" stroke-width="2"/>
+    
+    <!-- Forehead scarifications - three horizontal lines -->
+    <line x1="155" y1="175" x2="245" y2="175" stroke="#1C1917" stroke-width="2.5"/>
+    <line x1="160" y1="185" x2="240" y2="185" stroke="#1C1917" stroke-width="2"/>
+    <line x1="165" y1="195" x2="235" y2="195" stroke="#1C1917" stroke-width="2"/>
+    
+    <!-- Eyes - downcast, serene expression -->
+    <g id="eyes">
+      <!-- Eye sockets -->
+      <ellipse cx="175" cy="220" rx="12" ry="20" fill="#1C1917"/>
+      <ellipse cx="225" cy="220" rx="12" ry="20" fill="#1C1917"/>
+      
+      <!-- Eyelids (characteristic half-closed) -->
+      <path d="M163,210 Q175,215 187,210" stroke="#000" stroke-width="2" fill="none"/>
+      <path d="M213,210 Q225,215 237,210" stroke="#000" stroke-width="2" fill="none"/>
+    </g>
+    
+    <!-- Refined nose -->
+    <path d="M200,205 L200,255" stroke="#1C1917" stroke-width="2.5"/>
+    <path d="M192,252 Q200,257 208,252" stroke="#1C1917" stroke-width="2" fill="none"/>
+    
+    <!-- Delicate mouth with subtle smile -->
+    <path d="M175,275 Q200,285 225,275" stroke="#1C1917" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="200" cy="279" rx="22" ry="7" fill="#654321" opacity="0.6"/>
+    
+    <!-- Facial tattoo marks (vertical lines on cheeks) -->
+    <line x1="155" y1="240" x2="155" y2="265" stroke="#1C1917" stroke-width="1.5" opacity="0.7"/>
+    <line x1="150" y1="245" x2="150" y2="270" stroke="#1C1917" stroke-width="1.5" opacity="0.7"/>
+    <line x1="245" y1="240" x2="245" y2="265" stroke="#1C1917" stroke-width="1.5" opacity="0.7"/>
+    <line x1="250" y1="245" x2="250" y2="270" stroke="#1C1917" stroke-width="1.5" opacity="0.7"/>
+    
+    <!-- Neck/base -->
+    <rect x="180" y="340" width="40" height="30" rx="5" fill="#8B4513" stroke="#1C1917" stroke-width="2"/>
+  </g>
+  
+  <!-- Decorative beads -->
+  <g id="beads">
+    <circle cx="140" cy="280" r="5" fill="#FFF" opacity="0.9"/>
+    <circle cx="260" cy="280" r="5" fill="#FFF" opacity="0.9"/>
+    <circle cx="135" cy="240" r="4" fill="#DC2626"/>
+    <circle cx="265" cy="240" r="4" fill="#DC2626"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="420" text-anchor="middle" fill="#1C1917" font-family="Georgia, serif" font-size="32" font-weight="bold">
+    Masque Baoulé
+  </text>
+  <text x="200" y="452" text-anchor="middle" fill="#1C1917" font-family="Arial, sans-serif" font-size="18">
+    Côte d'Ivoire • XXe siècle
+  </text>
+</svg>

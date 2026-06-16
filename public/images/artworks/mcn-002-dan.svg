@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+    <defs>
+        <radialGradient id="dan-bg">
+            <stop offset="0%" style="stop-color:#7F1D1D"/>
+            <stop offset="100%" style="stop-color:#450A0A"/>
+        </radialGradient>
+        <linearGradient id="wood-polish" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#78350F"/>
+            <stop offset="30%" style="stop-color:#582010"/>
+            <stop offset="70%" style="stop-color:#44200F"/>
+            <stop offset="100%" style="stop-color:#78350F"/>
+        </linearGradient>
+        <filter id="smooth-glow">
+            <feGaussianBlur stdDeviation="2"/>
+        </filter>
+    </defs>
+
+    <!-- Background -->
+    <rect width="100%" height="100%" fill="url(#dan-bg)"/>
+
+    <!-- Dan mask - known for polished surfaces and serene expressions -->
+    <g id="mask">
+        <!-- Face - elongated oval with polished wood appearance -->
+        <ellipse cx="200" cy="240" rx="95" ry="130" fill="url(#wood-polish)" stroke="#1C1917" stroke-width="2"/>
+
+        <!-- Highlight on polished surface -->
+        <ellipse cx="180" cy="200" rx="40" ry="60" fill="#8B4513" opacity="0.3"/>
+        <ellipse cx="170" cy="190" rx="25" ry="40" fill="#A0522D" opacity="0.4" filter="url(#smooth-glow)"/>
+
+        <!-- High forehead -->
+        <path d="M150,150 Q200,130 250,150" fill="#582010" opacity="0.6"/>
+
+        <!-- Almond-shaped eyes - characteristic Dan feature -->
+        <g id="eyes">
+            <ellipse cx="175" cy="225" rx="14" ry="24" fill="#000"/>
+            <ellipse cx="175" cy="218" rx="5" ry="8" fill="#FFF" opacity="0.25"/>
+
+            <ellipse cx="225" cy="225" rx="14" ry="24" fill="#000"/>
+            <ellipse cx="225" cy="218" rx="5" ry="8" fill="#FFF" opacity="0.25"/>
+        </g>
+
+        <!-- Refined nose - straight line characteristic -->
+        <line x1="200" y1="180" x2="200" y2="250" stroke="#1C1917" stroke-width="3"/>
+        <path d="M195,245 L205,245" stroke="#1C1917" stroke-width="2"/>
+
+        <!-- Delicate mouth -->
+        <path d="M175,275 Q200,283 225,275" stroke="#000" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="200" cy="278" rx="20" ry="8" fill="#44200F" opacity="0.5"/>
+
+        <!-- Facial scarification (subtle lines) -->
+        <line x1="145" y1="230" x2="160" y2="230" stroke="#1C1917" stroke-width="1.5" opacity="0.6"/>
+        <line x1="240" y1="230" x2="255" y2="230" stroke="#1C1917" stroke-width="1.5" opacity="0.6"/>
+
+        <!-- Chin curve -->
+        <path d="M150,340 Q200,360 250,340" stroke="#1C1917" stroke-width="2" fill="none" opacity="0.5"/>
+    </g>
+
+    <!-- Fiber/raffia attachments at bottom -->
+    <g id="raffia" opacity="0.7">
+        <line x1="140" y1="360" x2="135" y2="390" stroke="#D4A574" stroke-width="3"/>
+        <line x1="155" y1="360" x2="150" y2="395" stroke="#C19A6B" stroke-width="3"/>
+        <line x1="170" y1="365" x2="168" y2="398" stroke="#D4A574" stroke-width="2"/>
+        <line x1="185" y1="365" x2="183" y2="400" stroke="#C19A6B" stroke-width="2"/>
+        <line x1="215" y1="365" x2="217" y2="400" stroke="#D4A574" stroke-width="2"/>
+        <line x1="230" y1="365" x2="232" y2="398" stroke="#C19A6B" stroke-width="2"/>
+        <line x1="245" y1="360" x2="250" y2="395" stroke="#D4A574" stroke-width="3"/>
+        <line x1="260" y1="360" x2="265" y2="390" stroke="#C19A6B" stroke-width="3"/>
+    </g>
+
+    <!-- Decorative elements -->
+    <g id="decoration">
+        <!-- Small beads along the edge -->
+        <circle cx="130" cy="200" r="4" fill="#DC2626"/>
+        <circle cx="270" cy="200" r="4" fill="#DC2626"/>
+        <circle cx="125" cy="260" r="3" fill="#FFF" opacity="0.8"/>
+        <circle cx="275" cy="260" r="3" fill="#FFF" opacity="0.8"/>
+    </g>
+
+    <!-- Title -->
+    <text x="200" y="440" text-anchor="middle" fill="white" font-family="Georgia, serif" font-size="32" font-weight="bold">
+    Masque Dan
+    </text>
+    <text x="200" y="470" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" opacity="0.95">
+    Côte d'Ivoire • XXe siècle
+    </text>
+</svg>

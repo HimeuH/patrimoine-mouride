@@ -1,0 +1,610 @@
+[
+  {
+    "id": "gmt-vue-ensemble",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-001",
+    "type": "lieu",
+    "title": {
+      "fr": "Vue d'ensemble — Grande Mosquée de Touba",
+      "en": "Overview — Great Mosque of Touba",
+      "wo": "Xool ci kanam — Jàmano bu mag bu Tuubaa"
+    },
+    "shortDescription": {
+      "fr": "Chef-d'œuvre alliant styles mauresque et soudanais, inaugurée le 7 juin 1963.",
+      "en": "Masterpiece blending Moorish and Sudanese styles, inaugurated on June 7, 1963.",
+      "wo": "Benn ooto bu rafet bu bokk ak style mauresque ak soudanais, daanu ci 7 juin 1963."
+    },
+    "fullDescription": {
+      "fr": "La Grande Mosquée de Touba est le monument le plus emblématique de la Muridiyya. Conçue par l'architecte Mohamed Gorgui Seyni Gueye, elle synthétise les traditions architecturales mauresques d'Afrique du Nord et soudanaises d'Afrique de l'Ouest. Décidée par Cheikh Ahmadou Bamba en 1926, sa construction s'est achevée en 1963 sous la direction de Serigne Fallou Mbacké, deuxième Khalife Général des Mourides. Avec ses cinq minarets et sa coupole centrale, elle incarne la grandeur spirituelle et architecturale de la confrérie.",
+      "en": "The Great Mosque of Touba is the most emblematic monument of the Muridiyya. Designed by architect Mohamed Gorgui Seyni Gueye, it synthesizes Moorish architectural traditions from North Africa and Sudanese traditions from West Africa. Decided upon by Cheikh Ahmadou Bamba in 1926, its construction was completed in 1963 under the direction of Serigne Fallou Mbacké, second Khalife Général of the Mourides.",
+      "wo": "Jàmano bu mag bu Tuubaa mooy benn cëpp bu mag ci Muridiyya. Architecte Mohamed Gorgui Seyni Gueye defar na ko, mu bokk ak style mauresque ak soudanais. Cheikh Ahmadou Bamba daanël ko ci 1926, te Serigne Fallou Mbacké jeexal ko ci 1963."
+    },
+    "historicalContext": {
+      "fr": "Cheikh Ahmadou Bamba avait exprimé sa volonté de voir construire une mosquée à Touba dès la fondation de la cité sainte en 1887. La première pierre symbolique fut posée par le Cheikh lui-même. L'édifice fut inauguré six ans après sa construction sous le Khalifat de Cheikh Mouhamed Fadel Mbacké, en présence du premier président du Sénégal indépendant, Léopold Sédar Senghor.",
+      "en": "Cheikh Ahmadou Bamba had expressed his wish to see a mosque built in Touba from the foundation of the holy city in 1887. The symbolic first stone was laid by the Sheikh himself. The edifice was inaugurated six years into its construction under the Khalifate of Cheikh Mouhamed Fadel Mbacké, in the presence of Senegal's first president, Léopold Sédar Senghor.",
+      "wo": "Cheikh Ahmadou Bamba dafay bëgg jàmano ci Tuubaa bi mu daanël dëkk bi ci 1887. Moo jox dëkk-dëkk bu njëkk. Dañu ko daanu ci Khalifat Cheikh Mouhamed Fadel Mbacké, ak Léopold Sédar Senghor."
+    },
+    "imageUrl": "/images/objects/gmt-vue-ensemble.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-vue-ensemble.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-vue-ensemble-fr.mp3",
+      "en": "/audio/gmt-vue-ensemble-en.mp3",
+      "wo": "/audio/gmt-vue-ensemble-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8700, "lng": -15.8833 },
+    "relatedObjects": ["gmt-minaret-lamp-fall", "gmt-mausolee-cab", "gmt-interieur"],
+    "tags": ["mosquée", "architecture", "Touba", "Muridiyya", "1963"],
+    "featured": true,
+    "displayOrder": 1
+  },
+  {
+    "id": "gmt-minaret-lamp-fall",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-002",
+    "type": "architecture",
+    "title": {
+      "fr": "Minaret Lamp Fall (86,80 m)",
+      "en": "Lamp Fall Minaret (86.80 m)",
+      "wo": "Minaret Lamp Fall (86,80 m)"
+    },
+    "shortDescription": {
+      "fr": "Le plus haut des cinq minarets, nommé en hommage à Cheikh Ibrahima Fall, fondateur des Baye Fall.",
+      "en": "The tallest of the five minarets, named in honor of Cheikh Ibrahima Fall, founder of the Baye Fall.",
+      "wo": "Minaret bu mag ci ñaari-juróom minaret yi, tural ak tur Cheikh Ibrahima Fall."
+    },
+    "fullDescription": {
+      "fr": "Le minaret Lamp Fall est le minaret central et le plus élevé de la Grande Mosquée de Touba, culminant à 86,80 mètres. Il est nommé en hommage à Cheikh Ibrahima Fall, disciple emblématique de Cheikh Ahmadou Bamba et fondateur du mouvement Baye Fall au sein de la Muridiyya. Les quatre minarets d'angle atteignent quant à eux 66 mètres chacun. L'ensemble forme une silhouette architecturale reconnaissable de plusieurs kilomètres, dominant la ville sainte de Touba.",
+      "en": "The Lamp Fall minaret is the central and tallest minaret of the Great Mosque of Touba, reaching 86.80 meters. It is named after Cheikh Ibrahima Fall, emblematic disciple of Cheikh Ahmadou Bamba and founder of the Baye Fall movement within the Muridiyya. The four corner minarets each reach 66 meters. Together they form an architectural silhouette recognizable from several kilometers, dominating the holy city of Touba.",
+      "wo": "Minaret Lamp Fall mooy minaret bu kanam ak bu mag ci jàmano bu mag bu Tuubaa, mu jeex ci 86,80 mètre. Tural na ak tur Cheikh Ibrahima Fall, xarit bu Cheikh Ahmadou Bamba ak boroom Baye Fall. Ñaari-juróom minaret yu góór yi jeex na ñoom ci 66 mètre."
+    },
+    "historicalContext": {
+      "fr": "Cheikh Ibrahima Fall (1855–1930), surnommé Lamp Fall (« la lampe de Fall »), est l'un des compagnons les plus proches de Cheikh Ahmadou Bamba. Son dévouement absolu et son ascèse radicale ont donné naissance à l'ordre des Baye Fall. Le minaret qui porte son nom symbolise la lumière spirituelle qu'il représente dans la tradition mouride.",
+      "en": "Cheikh Ibrahima Fall (1855–1930), nicknamed Lamp Fall ('the lamp of Fall'), is one of the closest companions of Cheikh Ahmadou Bamba. His absolute devotion and radical asceticism gave birth to the Baye Fall order. The minaret bearing his name symbolizes the spiritual light he represents in the Mouride tradition.",
+      "wo": "Cheikh Ibrahima Fall (1855–1930), xam-xam ne Lamp Fall, mooy benn xarit bu wëcceel Cheikh Ahmadou Bamba. Fepp dooley ak ruuh yi moo tax Baye Fall daanël. Minaret bi wone jëm wi mu am ci Muridiyya."
+    },
+    "imageUrl": "/images/objects/gmt-minaret-lamp-fall.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-minaret-lamp-fall.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-minaret-lamp-fall-fr.mp3",
+      "en": "/audio/gmt-minaret-lamp-fall-en.mp3",
+      "wo": "/audio/gmt-minaret-lamp-fall-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8702, "lng": -15.8832 },
+    "relatedObjects": ["gmt-vue-ensemble", "gmt-minarets-angles"],
+    "tags": ["minaret", "Lamp Fall", "Ibrahima Fall", "Baye Fall", "architecture"],
+    "featured": true,
+    "displayOrder": 2
+  },
+  {
+    "id": "gmt-minarets-angles",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-003",
+    "type": "architecture",
+    "title": {
+      "fr": "Les quatre minarets d'angle (66 m)",
+      "en": "The four corner minarets (66 m)",
+      "wo": "Ñaari-juróom minaret yu góór yi (66 m)"
+    },
+    "shortDescription": {
+      "fr": "Quatre minarets de 66 mètres encadrant la mosquée aux quatre coins, symboles de la présence de l'islam aux quatre horizons.",
+      "en": "Four 66-meter minarets framing the mosque at its four corners, symbols of Islam's presence in all four directions.",
+      "wo": "Ñaari minaret yu 66 mètre ci ñaari xënt jàmano bi, wone diine ci kanam yépp."
+    },
+    "fullDescription": {
+      "fr": "Les quatre minarets d'angle de la Grande Mosquée de Touba s'élèvent à 66 mètres chacun. Ils encadrent l'édifice aux quatre points cardinaux et participent à la majesté de l'ensemble architectural. Leur forme combine les influences mauresque — visible dans les muqarnas et les motifs géométriques — et les traditions constructives locales. Ensemble avec le minaret central Lamp Fall, ils forment un ensemble de cinq minarets unique en Afrique de l'Ouest.",
+      "en": "The four corner minarets of the Great Mosque of Touba each rise to 66 meters. They frame the building at the four cardinal points and contribute to the majesty of the architectural ensemble. Their form combines Moorish influences — visible in the muqarnas and geometric patterns — and local construction traditions. Together with the central Lamp Fall minaret, they form an ensemble of five minarets unique in West Africa.",
+      "wo": "Ñaari minaret yu góór yi ci jàmano bu mag bu Tuubaa jeex na ñoom ci 66 mètre. Dañu ëmb kër bi ci ñaari xënt ak dëkk-dëkk yu rafet. Ak minaret Lamp Fall, dañu jëll ñaari-juróom minaret bu aañ ci Afrik bu Réew."
+    },
+    "historicalContext": {
+      "fr": "Le nombre cinq (4 + 1) des minarets n'est pas anodin dans la symbolique islamique : il évoque les cinq piliers de l'islam. La disposition aux quatre angles rappelle également la tradition architecturale des grandes mosquées abbasides et ottomanes, tout en s'ancrant dans une esthétique proprement sahélienne.",
+      "en": "The number five (4 + 1) of the minarets is not coincidental in Islamic symbolism: it evokes the five pillars of Islam. The arrangement at the four corners also recalls the architectural tradition of the great Abbasid and Ottoman mosques, while rooting itself in a distinctly Sahelian aesthetic.",
+      "wo": "Juróom minaret yi wone ñaari-juróom tukkis yu Islam. Njëkkël bi tëj ak tradition yu jàmano yu mag yu Abbasid ak Ottoman, te am na jëm bu sahel."
+    },
+    "imageUrl": "/images/objects/gmt-minarets-angles.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-minarets-angles.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-minarets-angles-fr.mp3",
+      "en": "/audio/gmt-minarets-angles-en.mp3",
+      "wo": "/audio/gmt-minarets-angles-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8699, "lng": -15.8835 },
+    "relatedObjects": ["gmt-minaret-lamp-fall", "gmt-vue-ensemble"],
+    "tags": ["minaret", "architecture", "cinq piliers", "mauresque"],
+    "featured": false,
+    "displayOrder": 3
+  },
+  {
+    "id": "gmt-mausolee-cab",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-004",
+    "type": "mausolée",
+    "title": {
+      "fr": "Mausolée de Cheikh Ahmadou Bamba",
+      "en": "Mausoleum of Cheikh Ahmadou Bamba",
+      "wo": "Mausolée Cheikh Ahmadou Bamba"
+    },
+    "shortDescription": {
+      "fr": "Lieu de sépulture et de pèlerinage du fondateur de la Muridiyya (1853–1927), au cœur de la grande mosquée.",
+      "en": "Burial place and pilgrimage site of the Muridiyya founder (1853–1927), at the heart of the great mosque.",
+      "wo": "Kër pemb ak ziyara Cheikh Ahmadou Bamba (1853–1927), ci biir jàmano bu mag bi."
+    },
+    "fullDescription": {
+      "fr": "Le mausolée de Cheikh Ahmadou Bamba Mbacké est situé au cœur de la Grande Mosquée de Touba. C'est le lieu le plus sacré de la Muridiyya, destination principale des millions de pèlerins qui affluent à Touba lors du Grand Magal. Cheikh Ahmadou Bamba (1853–1927), surnommé Khadimou Rassoul (serviteur du Prophète), a fondé la Muridiyya à la fin du XIXe siècle au Sénégal, après avoir résisté pacifiquement à la colonisation française. Son mausolée est orné de soieries précieuses et de calligraphies coraniques.",
+      "en": "The mausoleum of Cheikh Ahmadou Bamba Mbacké is located at the heart of the Great Mosque of Touba. It is the holiest place of the Muridiyya, the main destination of the millions of pilgrims who flock to Touba during the Grand Magal. Cheikh Ahmadou Bamba (1853–1927), nicknamed Khadimou Rassoul (servant of the Prophet), founded the Muridiyya in late 19th century Senegal, after peacefully resisting French colonization. His mausoleum is adorned with precious silks and Quranic calligraphy.",
+      "wo": "Mausolée Cheikh Ahmadou Bamba Mbacké nekk na ci biir jàmano bu mag bu Tuubaa. Mooy kër bu sell bu mag ci Muridiyya, te nit yu bari ñay dem ko ci Grand Magal. Cheikh Ahmadou Bamba (1853–1927), xam-xam ne Khadimou Rassoul, moo daanël Muridiyya ci Senegaal ci yoon buñoo ñëw ci XIXe siècle."
+    },
+    "historicalContext": {
+      "fr": "Cheikh Ahmadou Bamba fut exilé deux fois par l'administration coloniale française — au Gabon (1895–1902) et en Mauritanie (1903–1907) — en raison de son influence grandissante et de sa résistance pacifique à l'occupation. À son retour, il continua à développer la Muridiyya et à composer ses Xassaids. Il s'éteignit le 19 juillet 1927. Le Grand Magal de Touba, commémorant son départ en exil, est l'un des plus grands rassemblements religieux au monde.",
+      "en": "Cheikh Ahmadou Bamba was exiled twice by the French colonial administration — to Gabon (1895–1902) and Mauritania (1903–1907) — due to his growing influence and peaceful resistance to occupation. Upon his return, he continued to develop the Muridiyya and compose his Xassaids. He passed away on July 19, 1927. The Grand Magal of Touba, commemorating his departure into exile, is one of the largest religious gatherings in the world.",
+      "wo": "Dañu jàll Cheikh Ahmadou Bamba ñaari yoon — ci Gabon (1895–1902) ak Mauritanie (1903–1907) — fi ko yaram ak jàmm. Bi mu dellu, mu jëf Muridiyya ak xassida yi. Mu dem ci 19 juillet 1927. Grand Magal bu Tuubaa, ku ko kaw yeesal, mooy benn yërmande bu mag ci asamaan."
+    },
+    "imageUrl": "/images/objects/gmt-mausolee-cab.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-mausolee-cab.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-mausolee-cab-fr.mp3",
+      "en": "/audio/gmt-mausolee-cab-en.mp3",
+      "wo": "/audio/gmt-mausolee-cab-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8701, "lng": -15.8834 },
+    "relatedObjects": ["gmt-mausolee-fallou", "gmt-vue-ensemble", "kxy-premiers-ecrits"],
+    "tags": ["mausolée", "Cheikh Ahmadou Bamba", "Khadimou Rassoul", "pèlerinage", "Magal"],
+    "featured": true,
+    "displayOrder": 4
+  },
+  {
+    "id": "gmt-mausolee-fallou",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-005",
+    "type": "mausolée",
+    "title": {
+      "fr": "Mausolée de Serigne Fallou Mbacké",
+      "en": "Mausoleum of Serigne Fallou Mbacké",
+      "wo": "Mausolée Serigne Fallou Mbacké"
+    },
+    "shortDescription": {
+      "fr": "Deuxième Khalife Général des Mourides, il dirigea l'achèvement et l'inauguration de la grande mosquée en 1963.",
+      "en": "Second Khalife Général of the Mourides, he led the completion and inauguration of the great mosque in 1963.",
+      "wo": "Khalife Général gu ñaari Muridiyya, mu jeexal ak daanël jàmano bu mag bi ci 1963."
+    },
+    "fullDescription": {
+      "fr": "Serigne Fallou Mbacké (1888–1968) est le deuxième fils de Cheikh Ahmadou Bamba à avoir exercé la fonction de Khalife Général des Mourides. C'est sous sa direction que la Grande Mosquée de Touba fut achevée et inaugurée en 1963. Il est reconnu pour avoir profondément consolidé l'organisation de la confrérie et développé la ville sainte de Touba. Son mausolée se trouve à l'intérieur de la grande mosquée, aux côtés de celui de son père.",
+      "en": "Serigne Fallou Mbacké (1888–1968) is the second son of Cheikh Ahmadou Bamba to have held the position of Khalife Général of the Mourides. It was under his leadership that the Great Mosque of Touba was completed and inaugurated in 1963. He is recognized for having deeply consolidated the organization of the brotherhood and developed the holy city of Touba. His mausoleum is inside the great mosque, alongside that of his father.",
+      "wo": "Serigne Fallou Mbacké (1888–1968) mooy doom gu ñaari Cheikh Ahmadou Bamba bu dem ci Khalife Général. Mu la jàmano bu mag bi jeexal ak daanël ci 1963. Mausolée mi nekk na ci biir jàmano bi, ak sa bëy yi."
+    },
+    "historicalContext": {
+      "fr": "Le Khalifat de Serigne Fallou (1945–1968) coïncide avec l'indépendance du Sénégal (1960) et les premières années de la République. Cette période est marquée par un rapprochement entre la confrérie mouride et l'État sénégalais, illustré par la présence du président Senghor à l'inauguration de la mosquée.",
+      "en": "The Khalifate of Serigne Fallou (1945–1968) coincides with Senegalese independence (1960) and the early years of the Republic. This period is marked by a rapprochement between the Mouride brotherhood and the Senegalese state, illustrated by President Senghor's presence at the inauguration of the mosque.",
+      "wo": "Khalifat Serigne Fallou (1945–1968) ànd na ak yëgël Senegaal (1960). Simb bi tëj ak yoon wi Muridiyya ak Senegaal, te Senghor dem ci daanël jàmano bi."
+    },
+    "imageUrl": "/images/objects/gmt-mausolee-fallou.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-mausolee-fallou.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-mausolee-fallou-fr.mp3",
+      "en": "/audio/gmt-mausolee-fallou-en.mp3",
+      "wo": "/audio/gmt-mausolee-fallou-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8700, "lng": -15.8833 },
+    "relatedObjects": ["gmt-mausolee-cab", "gmt-vue-ensemble"],
+    "tags": ["mausolée", "Serigne Fallou", "Khalife", "1963"],
+    "featured": false,
+    "displayOrder": 5
+  },
+  {
+    "id": "gmt-interieur",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-006",
+    "type": "architecture",
+    "title": {
+      "fr": "Intérieur — Marbre bleu et albâtre",
+      "en": "Interior — Blue marble and alabaster",
+      "wo": "Ci biir — Marbre bu xonq ak albâtre"
+    },
+    "shortDescription": {
+      "fr": "Un intérieur majestueux orné de marbre bleu précieux et d'albâtre, capable d'accueillir 6 000 fidèles.",
+      "en": "A majestic interior adorned with precious blue marble and alabaster, able to accommodate 6,000 worshippers.",
+      "wo": "Biir bu mag bu tëral ak marbre bu xonq ak albâtre, mu mëna fay 6 000 nit."
+    },
+    "fullDescription": {
+      "fr": "L'intérieur de la Grande Mosquée de Touba est remarquable par la qualité de ses matériaux et la richesse de sa décoration. Le sol et les colonnes sont revêtus de marbre bleu précieux et d'albâtre, choisis pour leur beauté et leur symbolique de pureté. La salle de prière principale peut accueillir 6 000 fidèles. Les travaux de rénovation et d'embellissement engagés par le Khalife Général Serigne Mountakha Bassirou Mbacké ont récemment agrandi et embelli l'édifice, renforçant sa capacité d'accueil et la splendeur de son intérieur.",
+      "en": "The interior of the Great Mosque of Touba is remarkable for the quality of its materials and the richness of its decoration. The floor and columns are clad in precious blue marble and alabaster, chosen for their beauty and symbolism of purity. The main prayer hall can accommodate 6,000 worshippers. Renovation and beautification works undertaken by Khalife Général Serigne Mountakha Bassirou Mbacké have recently expanded and beautified the edifice.",
+      "wo": "Biir jàmano bu mag bi saf na ak marbre bu xonq ak albâtre yu rafet. Sallu bi mëna fay 6 000 nit. Serigne Mountakha Bassirou Mbacké moo sàkk liggéey yu wëcceel yi mu yëgëlël kër bi."
+    },
+    "historicalContext": {
+      "fr": "L'utilisation du marbre bleu dans une mosquée d'Afrique subsaharienne est une singularité architecturale majeure. Ce matériau, importé pour l'occasion, témoigne de l'ambition du projet et de la capacité de la communauté mouride à mobiliser des ressources considérables pour la construction de leur lieu saint.",
+      "en": "The use of blue marble in a sub-Saharan African mosque is a major architectural singularity. This material, imported for the occasion, testifies to the ambition of the project and the Mouride community's capacity to mobilize considerable resources for the construction of their holy place.",
+      "wo": "Jëfandikoo marbre bu xonq ci jàmano bu Afrik bu Réew mooy benn njëkkël bu mag. Moo wone dëkk-dëkk bu Muridiyya ak mëneel mi ci liggéey yu xar-xare."
+    },
+    "imageUrl": "/images/objects/gmt-interieur.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-interieur.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-interieur-fr.mp3",
+      "en": "/audio/gmt-interieur-en.mp3",
+      "wo": "/audio/gmt-interieur-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8700, "lng": -15.8833 },
+    "relatedObjects": ["gmt-vue-ensemble", "gmt-cour"],
+    "tags": ["intérieur", "marbre", "albâtre", "décoration", "architecture"],
+    "featured": false,
+    "displayOrder": 6
+  },
+  {
+    "id": "gmt-cour",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-007",
+    "type": "espace",
+    "title": {
+      "fr": "Cour principale",
+      "en": "Main courtyard",
+      "wo": "Kaw kër bu mag bi"
+    },
+    "shortDescription": {
+      "fr": "Vaste espace de rassemblement et de prière en plein air, cœur vivant de la mosquée lors des grandes occasions.",
+      "en": "Vast open-air gathering and prayer space, the living heart of the mosque on great occasions.",
+      "wo": "Kaw bu mag bu xëcc ngir sallu ak dëkk-dëkk, biir jàmano bi ci yëgëlante yu mag."
+    },
+    "fullDescription": {
+      "fr": "La cour principale de la Grande Mosquée de Touba est un espace ouvert de grande dimension permettant à des milliers de fidèles supplémentaires de prier lors des grandes occasions comme le Grand Magal. Elle est encadrée par les galeries couvertes et les minarets d'angle. Sa surface en marbre blanc reflète la lumière du soleil et crée une atmosphère de sérénité et de recueillement. C'est dans cet espace que se déroulent de nombreuses cérémonies et que les pèlerins accomplissent leurs dévotions.",
+      "en": "The main courtyard of the Great Mosque of Touba is a large open space allowing thousands of additional worshippers to pray during major occasions such as the Grand Magal. It is framed by the covered galleries and corner minarets. Its white marble surface reflects sunlight and creates an atmosphere of serenity and contemplation. It is in this space that many ceremonies take place and pilgrims perform their devotions.",
+      "wo": "Kaw bu mag bu jàmano bu mag bu Tuubaa mooy kaw bu mag bu xëcc ngir nit yu bari ci Grand Magal. Dañu ko ëmb ak galerie yi ak minaret yi. Marbre bu weex bi nangu na béer bi te daj tere ak xol."
+    },
+    "historicalContext": {
+      "fr": "Lors du Grand Magal de Touba, qui commémore le départ en exil de Cheikh Ahmadou Bamba le 10 Safar de l'an de l'Hégire, des millions de pèlerins convergent vers la ville sainte. La cour principale et l'esplanade deviennent alors le théâtre de l'une des plus grandes concentrations humaines du continent africain.",
+      "en": "During the Grand Magal of Touba, which commemorates Cheikh Ahmadou Bamba's departure into exile on the 10th of Safar of the Hegira year, millions of pilgrims converge on the holy city. The main courtyard and esplanade then become the scene of one of the largest human gatherings on the African continent.",
+      "wo": "Ci Grand Magal bu Tuubaa, nit yu milyon ñay jëm ci dëkk bu sell bi. Kaw bi ak esplanade bi di am benn yërmande bu mag ci Afrik."
+    },
+    "imageUrl": "/images/objects/gmt-cour.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-cour.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-cour-fr.mp3",
+      "en": "/audio/gmt-cour-en.mp3",
+      "wo": "/audio/gmt-cour-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8698, "lng": -15.8832 },
+    "relatedObjects": ["gmt-vue-ensemble", "gmt-esplanade", "gmt-interieur"],
+    "tags": ["cour", "pèlerinage", "Magal", "espace", "prière"],
+    "featured": false,
+    "displayOrder": 7
+  },
+  {
+    "id": "gmt-esplanade",
+    "siteId": "grande-mosquee-touba",
+    "qrCode": "GMT-008",
+    "type": "espace",
+    "title": {
+      "fr": "Esplanade — Champ du Magal",
+      "en": "Esplanade — Magal Grounds",
+      "wo": "Esplanade — Àll bu Magal"
+    },
+    "shortDescription": {
+      "fr": "Vaste esplanade accueillant les millions de pèlerins lors du Grand Magal de Touba.",
+      "en": "Vast esplanade welcoming millions of pilgrims during the Grand Magal of Touba.",
+      "wo": "Esplanade bu mag buy fay nit yu milyon ci Grand Magal bu Tuubaa."
+    },
+    "fullDescription": {
+      "fr": "L'esplanade de la Grande Mosquée de Touba s'étend sur plusieurs hectares autour de l'édifice. Elle constitue l'espace d'accueil des pèlerins lors du Grand Magal, l'un des plus grands rassemblements religieux au monde. Des millions de fidèles s'y retrouvent chaque année pour commémorer l'exil de Cheikh Ahmadou Bamba. L'esplanade est également le lieu où se tiennent les prières en plein air, les conférences religieuses et les activités culturelles liées à la Muridiyya.",
+      "en": "The esplanade of the Great Mosque of Touba extends over several hectares around the building. It serves as the welcoming space for pilgrims during the Grand Magal, one of the largest religious gatherings in the world. Millions of worshippers gather there each year to commemorate the exile of Cheikh Ahmadou Bamba. The esplanade is also the venue for open-air prayers, religious conferences and cultural activities related to the Muridiyya.",
+      "wo": "Esplanade jàmano bu mag bu Tuubaa réy na ci kanam kër bi. Mu fay nit yu milyon ci Grand Magal, benn yërmande bu mag ci asamaan. Nit yi ñëw na fii faju faju ngir wax taarix bi Cheikh Ahmadou Bamba."
+    },
+    "historicalContext": {
+      "fr": "Le Grand Magal de Touba, institué par Serigne Fallou Mbacké, commémore le 10 Safar, date de l'exil de Cheikh Ahmadou Bamba au Gabon en 1895. Cet événement, vécu par les mourides comme un sacrifice et un triomphe spirituel, est commémoré chaque année et attire aujourd'hui entre 4 et 5 millions de pèlerins, faisant de Touba la deuxième plus grande concentration humaine au monde après La Mecque.",
+      "en": "The Grand Magal of Touba, established by Serigne Fallou Mbacké, commemorates the 10th of Safar, the date of Cheikh Ahmadou Bamba's exile to Gabon in 1895. This event, experienced by Mourides as a sacrifice and spiritual triumph, is commemorated each year and today attracts between 4 and 5 million pilgrims, making Touba the second largest human gathering in the world after Mecca.",
+      "wo": "Grand Magal bu Tuubaa, daanël ak Serigne Fallou Mbacké, feexe na 10 Safar, bés Cheikh Ahmadou Bamba jàll ci Gabon ci 1895. Simb bi ñëw na nit yu 4 ak 5 milyon, te Tuubaa am na rang gu ñaari ci asamaan ci La Mecque."
+    },
+    "imageUrl": "/images/objects/gmt-esplanade.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/gmt-esplanade.svg",
+    "audioUrl": {
+      "fr": "/audio/gmt-esplanade-fr.mp3",
+      "en": "/audio/gmt-esplanade-en.mp3",
+      "wo": "/audio/gmt-esplanade-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8695, "lng": -15.8830 },
+    "relatedObjects": ["gmt-cour", "gmt-vue-ensemble"],
+    "tags": ["esplanade", "Magal", "pèlerinage", "rassemblement", "4 millions"],
+    "featured": false,
+    "displayOrder": 8
+  },
+  {
+    "id": "kxy-manuscrits",
+    "siteId": "musee-fathul-fatah",
+    "qrCode": "KXY-001",
+    "type": "manuscrit",
+    "title": {
+      "fr": "Manuscrits originaux des Xassaids",
+      "en": "Original Xassaid manuscripts",
+      "wo": "Bind yi bu njëkk yu Xassida yi"
+    },
+    "shortDescription": {
+      "fr": "Poèmes soufis composés par Cheikh Ahmadou Bamba, conservés dans leur forme manuscrite originale.",
+      "en": "Sufi poems composed by Cheikh Ahmadou Bamba, preserved in their original manuscript form.",
+      "wo": "Xassida yu soufie yu Cheikh Ahmadou Bamba, denc ci suba mi mu leen bind."
+    },
+    "fullDescription": {
+      "fr": "Les Xassaids de Cheikh Ahmadou Bamba constituent l'une des œuvres poétiques soufies les plus importantes d'Afrique de l'Ouest. Ces poèmes en arabe, écrits notamment durant les périodes d'exil du Cheikh, traitent de théologie islamique, de spiritualité soufie, de la dévotion au Prophète Mohammed (PSL) et de l'éthique de la vie mouride. Le Musée Fathul Fatah conserve des manuscrits originaux de ces Xassaids, calligraphiés de la main du Cheikh ou de ses proches disciples.",
+      "en": "The Xassaids of Cheikh Ahmadou Bamba constitute one of the most important Sufi poetic works in West Africa. These poems in Arabic, written notably during the Sheikh's periods of exile, deal with Islamic theology, Sufi spirituality, devotion to the Prophet Mohammed (PSL) and the ethics of Mouride life. The Fathul Fatah Museum preserves original manuscripts of these Xassaids, calligraphed by the Sheikh's hand or by his close disciples.",
+      "wo": "Xassida yi Cheikh Ahmadou Bamba dañu am yëg bu mag ci Afrik bu Réew. Dañu leen bind ci arabe, ca Cheikh jaax, ci xam Islam, ruuh soufi ak nguur Muridiyya. Musée Fathul Fatah denc na bind yi bu njëkk yu Xassida yi."
+    },
+    "historicalContext": {
+      "fr": "Cheikh Ahmadou Bamba a composé plus de 30 000 vers de poésie islamique au cours de sa vie. Ses Xassaids les plus célèbres incluent Maadul Jawâad, Jazbul Quloub, Massalikul Jinaane et Muridiyyatu. Ces textes continuent d'être récités, chantés et mémorisés par des millions de mourides à travers le monde.",
+      "en": "Cheikh Ahmadou Bamba composed more than 30,000 verses of Islamic poetry during his lifetime. His most famous Xassaids include Maadul Jawâad, Jazbul Quloub, Massalikul Jinaane and Muridiyyatu. These texts continue to be recited, sung and memorized by millions of Mourides around the world.",
+      "wo": "Cheikh Ahmadou Bamba bind na yëgëlante 30 000 vers ci xassida ci am bi mu dóór. Xassida yi bu mag ci ñoom : Maadul Jawâad, Jazbul Quloub, Massalikul Jinaane ak Muridiyyatu. Nit yu milyon ci asamaan ñay leen wax, fecc ak xam."
+    },
+    "imageUrl": "/images/objects/kxy-manuscrits.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/kxy-manuscrits.svg",
+    "audioUrl": {
+      "fr": "/audio/kxy-manuscrits-fr.mp3",
+      "en": "/audio/kxy-manuscrits-en.mp3",
+      "wo": "/audio/kxy-manuscrits-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8688, "lng": -15.8820 },
+    "relatedObjects": ["kxy-premiers-ecrits", "dk-bibliotheque", "gmt-mausolee-cab"],
+    "tags": ["xassaid", "manuscrit", "poésie soufie", "arabe", "Cheikh Ahmadou Bamba"],
+    "featured": true,
+    "displayOrder": 1
+  },
+  {
+    "id": "kxy-premiers-ecrits",
+    "siteId": "musee-fathul-fatah",
+    "qrCode": "KXY-002",
+    "type": "manuscrit",
+    "title": {
+      "fr": "Premiers écrits de Serigne Touba",
+      "en": "First writings of Serigne Touba",
+      "wo": "Bind yi bu njëkk yu Serigne Tuubaa"
+    },
+    "shortDescription": {
+      "fr": "Les textes fondateurs de la pensée de Cheikh Ahmadou Bamba, rédigés avant et pendant son premier exil.",
+      "en": "The foundational texts of Cheikh Ahmadou Bamba's thought, written before and during his first exile.",
+      "wo": "Bind yi bu njëkk yi Cheikh Ahmadou Bamba bind ci kanam ak ci jaax bi."
+    },
+    "fullDescription": {
+      "fr": "Les premiers écrits de Cheikh Ahmadou Bamba (Serigne Touba) témoignent de la formation et de l'épanouissement de sa pensée spirituelle et théologique. Rédigés avant sa première arrestation en 1895 et durant son exil au Gabon, ces textes posent les fondements de la doctrine mouride : la voie du travail (khidma), la dévotion totale au Prophète, et la maîtrise de l'âme (tarbiyya). Le Musée Fathul Fatah permet de découvrir ces écrits fondateurs dans leur contexte historique.",
+      "en": "The first writings of Cheikh Ahmadou Bamba (Serigne Touba) testify to the formation and flourishing of his spiritual and theological thought. Written before his first arrest in 1895 and during his exile in Gabon, these texts lay the foundations of Mouride doctrine: the path of work (khidma), total devotion to the Prophet, and mastery of the soul (tarbiyya). The Fathul Fatah Museum allows discovery of these founding writings in their historical context.",
+      "wo": "Bind yi bu njëkk yu Cheikh Ahmadou Bamba (Serigne Tuubaa) wone na yébbéef yi mu am ci diine ak ruuh. Bind yi ci kanam arrestation bi ci 1895 ak ci jaax bi ci Gabon, dañu jox tukkis Muridiyya: khidma, mujj ak Yàlla ak Nabi, ak tarbiyya."
+    },
+    "historicalContext": {
+      "fr": "Cheikh Ahmadou Bamba a commencé à écrire dès son jeune âge, formé par son père Mame Mor Anta Sali et par les grands maîtres soufis de l'époque. Ses écrits témoignent d'une maîtrise exceptionnelle des sciences islamiques classiques (fiqh, tafsir, hadith, tasawwuf) tout en développant une pensée originale sur la voie mouride.",
+      "en": "Cheikh Ahmadou Bamba began writing from a young age, trained by his father Mame Mor Anta Sali and the great Sufi masters of the era. His writings demonstrate exceptional mastery of classical Islamic sciences (fiqh, tafsir, hadith, tasawwuf) while developing original thought on the Mouride way.",
+      "wo": "Cheikh Ahmadou Bamba tàmbali bind ci ndaw bi, jàngal na ko baay bi Mame Mor Anta Sali ak ay sëriñ yu mag. Bind yi wone na mëneel bu mag ci xam Islam ak xam-xam bu mujj."
+    },
+    "imageUrl": "/images/objects/kxy-premiers-ecrits.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/kxy-premiers-ecrits.svg",
+    "audioUrl": {
+      "fr": "/audio/kxy-premiers-ecrits-fr.mp3",
+      "en": "/audio/kxy-premiers-ecrits-en.mp3",
+      "wo": "/audio/kxy-premiers-ecrits-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8689, "lng": -15.8821 },
+    "relatedObjects": ["kxy-manuscrits", "gmt-mausolee-cab"],
+    "tags": ["écrits", "doctrine mouride", "khidma", "tarbiyya", "exil"],
+    "featured": false,
+    "displayOrder": 2
+  },
+  {
+    "id": "kxy-objets-quotidien",
+    "siteId": "musee-fathul-fatah",
+    "qrCode": "KXY-003",
+    "type": "objet",
+    "title": {
+      "fr": "Objets de la vie quotidienne de l'époque",
+      "en": "Objects from daily life of the era",
+      "wo": "Njëkël yu nguur bi ci yoon wiy"
+    },
+    "shortDescription": {
+      "fr": "Collection d'objets témoignant du contexte de vie de Cheikh Ahmadou Bamba et de ses contemporains.",
+      "en": "Collection of objects testifying to the life context of Cheikh Ahmadou Bamba and his contemporaries.",
+      "wo": "Yëgëlante yu wone nguur bi Cheikh Ahmadou Bamba ak ñiy ci am ak mu."
+    },
+    "fullDescription": {
+      "fr": "Le Musée Fathul Fatah conserve une collection d'objets de la vie quotidienne du XIXe et début XXe siècle, contemporains de Cheikh Ahmadou Bamba. Ces objets — ustensiles, vêtements, outils d'écriture, instruments religieux — permettent de reconstituer le contexte matériel dans lequel a vécu et œuvré le fondateur de la Muridiyya. Ils témoignent de la culture sénégalaise de l'époque, marquée par l'influence islamique, les traditions wolof et la période coloniale.",
+      "en": "The Fathul Fatah Museum preserves a collection of daily life objects from the 19th and early 20th century, contemporary with Cheikh Ahmadou Bamba. These objects — utensils, clothing, writing tools, religious instruments — allow reconstruction of the material context in which the founder of the Muridiyya lived and worked. They testify to Senegalese culture of the era, marked by Islamic influence, Wolof traditions and the colonial period.",
+      "wo": "Musée Fathul Fatah denc na njëkël yu nguur bi ci XIXe ak tàmbali XXe siècle, ci yoon Cheikh Ahmadou Bamba. Njëkël yi — njëkël yu sàcc, njaay, jëfandikoo bind, njëkël yu diine — dañu wone nguur bi mu dék ci."
+    },
+    "historicalContext": {
+      "fr": "Le contexte historique de la vie de Cheikh Ahmadou Bamba est celui du Sénégal sous domination coloniale française (après 1865). Les objets du musée permettent de comprendre la résistance culturelle et spirituelle que représentait la Muridiyya face à l'assimilation coloniale.",
+      "en": "The historical context of Cheikh Ahmadou Bamba's life is that of Senegal under French colonial domination (after 1865). The museum's objects allow understanding of the cultural and spiritual resistance that the Muridiyya represented against colonial assimilation.",
+      "wo": "Nguur bi Cheikh Ahmadou Bamba dëkk ci mooy Senegaal ci colonisation francaise (ci kanam 1865). Njëkël yi musée bi wone tëralin ak ruuh Muridiyya ci kanam colonisation."
+    },
+    "imageUrl": "/images/objects/kxy-objets-quotidien.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/kxy-objets-quotidien.svg",
+    "audioUrl": {
+      "fr": "/audio/kxy-objets-quotidien-fr.mp3",
+      "en": "/audio/kxy-objets-quotidien-en.mp3",
+      "wo": "/audio/kxy-objets-quotidien-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8688, "lng": -15.8819 },
+    "relatedObjects": ["kxy-manuscrits", "kxy-vue-ensemble"],
+    "tags": ["objets", "quotidien", "XIXe siècle", "culture wolof", "colonisation"],
+    "featured": false,
+    "displayOrder": 3
+  },
+  {
+    "id": "kxy-vue-ensemble",
+    "siteId": "musee-fathul-fatah",
+    "qrCode": "KXY-004",
+    "type": "lieu",
+    "title": {
+      "fr": "Vue d'ensemble — Musée Fathul Fatah",
+      "en": "Overview — Fathul Fatah Museum",
+      "wo": "Xool ci kanam — Musée Fathul Fatah"
+    },
+    "shortDescription": {
+      "fr": "Temple de mémoire inauguré en août 2025, dédié à l'héritage intellectuel et spirituel de Serigne Touba.",
+      "en": "Temple of memory inaugurated in August 2025, dedicated to the intellectual and spiritual heritage of Serigne Touba.",
+      "wo": "Kër taarix wu daanu ci août 2025, mujj ak jëm Serigne Tuubaa."
+    },
+    "fullDescription": {
+      "fr": "Le Musée Fathul Fatah est un espace patrimonial unique en son genre, entièrement dédié à la valorisation de l'héritage de Cheikh Ahmadou Bamba. Inauguré le 9 août 2025, il constitue une étape majeure dans la préservation et la transmission de la mémoire mouride. Conçu comme un temple de mémoire, il rassemble des manuscrits, des objets historiques et des témoignages qui permettent de comprendre la dimension intellectuelle, spirituelle et humaine du fondateur de la Muridiyya.",
+      "en": "The Fathul Fatah Museum is a unique heritage space, entirely dedicated to the enhancement of Cheikh Ahmadou Bamba's heritage. Inaugurated on August 9, 2025, it constitutes a major step in the preservation and transmission of Mouride memory. Designed as a temple of memory, it brings together manuscripts, historical objects and testimonies that allow understanding of the intellectual, spiritual and human dimension of the founder of the Muridiyya.",
+      "wo": "Musée Fathul Fatah mooy kër patrimoine bu am jëm, mujj ci jëm Cheikh Ahmadou Bamba. Daanu na ci 9 août 2025, mu am rang bu mag ci denc taarix Muridiyya. Kër bii denc na bind, njëkël ak témoignage yu wone xam Cheikh Ahmadou Bamba."
+    },
+    "historicalContext": {
+      "fr": "La création du Musée Fathul Fatah s'inscrit dans une dynamique de valorisation du patrimoine islamique sénégalais, portée notamment par la Maison du Patrimoine Cheikh Ahmadou Bamba et des institutions académiques. Elle répond à une volonté croissante de préserver et de rendre accessible l'héritage intellectuel de la Muridiyya aux générations futures.",
+      "en": "The creation of the Fathul Fatah Museum is part of a dynamic of enhancing Senegalese Islamic heritage, carried notably by the Maison du Patrimoine Cheikh Ahmadou Bamba and academic institutions. It responds to a growing desire to preserve and make accessible the intellectual heritage of the Muridiyya to future generations.",
+      "wo": "Daanël Musée Fathul Fatah ànd na ak yoon wi xam-xam islamique ci Senegaal, def na ko Maison du Patrimoine Cheikh Ahmadou Bamba ak jàmano yu xam-xam. Mu wone soxor yi buy denc jëm Muridiyya ngir xale yi."
+    },
+    "imageUrl": "/images/objects/kxy-vue-ensemble.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/kxy-vue-ensemble.svg",
+    "audioUrl": {
+      "fr": "/audio/kxy-vue-ensemble-fr.mp3",
+      "en": "/audio/kxy-vue-ensemble-en.mp3",
+      "wo": "/audio/kxy-vue-ensemble-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8688, "lng": -15.8820 },
+    "relatedObjects": ["kxy-manuscrits", "kxy-premiers-ecrits", "kxy-objets-quotidien"],
+    "tags": ["musée", "patrimoine", "2025", "Fathul Fatah", "mémoire"],
+    "featured": true,
+    "displayOrder": 4
+  },
+  {
+    "id": "dk-bibliotheque",
+    "siteId": "daara-kaamil",
+    "qrCode": "DK-001",
+    "type": "lieu",
+    "title": {
+      "fr": "La bibliothèque — Qasidas de Cheikh Ahmadou Bamba",
+      "en": "The library — Qasidas of Cheikh Ahmadou Bamba",
+      "wo": "Librairie bi — Xassida yi Cheikh Ahmadou Bamba"
+    },
+    "shortDescription": {
+      "fr": "Gardienne de la production intellectuelle du fondateur de la Muridiyya, fondée en 1977 à Touba.",
+      "en": "Guardian of the intellectual production of the Muridiyya founder, established in 1977 in Touba.",
+      "wo": "Denc xassida yi Cheikh Ahmadou Bamba, daanël ci 1977 ci Tuubaa."
+    },
+    "fullDescription": {
+      "fr": "La bibliothèque du Daara Kaamil est le cœur de cet établissement fondé en 1977. Elle conserve les collections de Qasidas — poèmes religieux composés de versets coraniques — rédigées par Cheikh Ahmadou Bamba Mbacké. Ces textes constituent le socle de l'enseignement religieux et spirituel de la Muridiyya. La bibliothèque est accessible aux chercheurs, aux étudiants en sciences islamiques et aux fidèles souhaitant approfondir leur connaissance de l'œuvre du Cheikh.",
+      "en": "The Daara Kaamil library is the heart of this establishment founded in 1977. It preserves collections of Qasidas — religious poems composed of Quranic verses — written by Cheikh Ahmadou Bamba Mbacké. These texts form the foundation of the religious and spiritual teaching of the Muridiyya. The library is accessible to researchers, Islamic studies students and worshippers wishing to deepen their knowledge of the Sheikh's work.",
+      "wo": "Librairie Daara Kaamil mooy biir kër bi daanël ci 1977. Mu denc xassida — woy yu diine yu bind ci kurel Kuran — yu Cheikh Ahmadou Bamba Mbacké. Bind yi dañu jëm ngir jàng Muridiyya. Librairie bi am na dëgg ngir ñiy xam-xam, jàngalekat ak nit yu bëgg xam."
+    },
+    "historicalContext": {
+      "fr": "Le Daara Kaamil a été fondé pour répondre au besoin de centralisation et de préservation des écrits de Cheikh Ahmadou Bamba dispersés après sa disparition en 1927. Sa localisation stratégique entre la grande mosquée et le cimetière de Touba en fait un espace de mémoire au cœur de la cité sainte.",
+      "en": "Daara Kaamil was founded to meet the need for centralization and preservation of Cheikh Ahmadou Bamba's writings dispersed after his passing in 1927. Its strategic location between the great mosque and the cemetery of Touba makes it a memory space at the heart of the holy city.",
+      "wo": "Daara Kaamil daanël na ngir denc bind yi Cheikh Ahmadou Bamba yu jëbël ci 1927. Yoon wi nekk ci kaw jàmano bu mag ak pemb bi di ko jëkk ci dëkk bu sell bi."
+    },
+    "imageUrl": "/images/objects/dk-bibliotheque.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/dk-bibliotheque.svg",
+    "audioUrl": {
+      "fr": "/audio/dk-bibliotheque-fr.mp3",
+      "en": "/audio/dk-bibliotheque-en.mp3",
+      "wo": "/audio/dk-bibliotheque-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8695, "lng": -15.8845 },
+    "relatedObjects": ["kxy-manuscrits", "dk-salle-manuscrits", "dk-vue-ensemble"],
+    "tags": ["bibliothèque", "Qasidas", "manuscrits", "1977", "enseignement"],
+    "featured": true,
+    "displayOrder": 1
+  },
+  {
+    "id": "dk-salle-manuscrits",
+    "siteId": "daara-kaamil",
+    "qrCode": "DK-002",
+    "type": "espace",
+    "title": {
+      "fr": "Salle des manuscrits",
+      "en": "Manuscript room",
+      "wo": "Dëkk-dëkk bu bind yi"
+    },
+    "shortDescription": {
+      "fr": "Espace de conservation et de consultation des textes originaux de la Muridiyya.",
+      "en": "Space for the conservation and consultation of original Muridiyya texts.",
+      "wo": "Kaw ngir denc ak xool bind yi bu njëkk yu Muridiyya."
+    },
+    "fullDescription": {
+      "fr": "La salle des manuscrits du Daara Kaamil est dédiée à la conservation des textes originaux produits par Cheikh Ahmadou Bamba et ses disciples. On y trouve des copies manuscrites des Xassaids, des commentaires religieux (shuruh), des ijazas (autorisations spirituelles) et d'autres documents relatifs à l'histoire et à la doctrine de la Muridiyya. Ces documents sont classés et indexés pour faciliter leur consultation par les chercheurs.",
+      "en": "The manuscript room of Daara Kaamil is dedicated to the conservation of original texts produced by Cheikh Ahmadou Bamba and his disciples. It contains handwritten copies of the Xassaids, religious commentaries (shuruh), ijazas (spiritual authorizations) and other documents related to the history and doctrine of the Muridiyya. These documents are classified and indexed to facilitate consultation by researchers.",
+      "wo": "Dëkk-dëkk bu bind yi Daara Kaamil mujj na ci denc bind yi bu njëkk yu Cheikh Ahmadou Bamba ak xarit yi. Am na copy Xassida yi, shuruh, ijaza ak njëkël yi ci taarix ak xam Muridiyya."
+    },
+    "historicalContext": {
+      "fr": "La préservation des manuscrits islamiques en Afrique de l'Ouest est un enjeu patrimonial majeur. Des initiatives comme Tombouctou Manuscripts Project ont montré l'importance et la richesse des productions intellectuelles islamiques africaines. Le Daara Kaamil s'inscrit dans cette tradition de conservation du patrimoine écrit islamique au Sénégal.",
+      "en": "The preservation of Islamic manuscripts in West Africa is a major heritage challenge. Initiatives like the Timbuktu Manuscripts Project have shown the importance and richness of African Islamic intellectual productions. Daara Kaamil is part of this tradition of preserving Islamic written heritage in Senegal.",
+      "wo": "Denc bind yu islamique ci Afrik bu Réew mooy benn yoon bu xam-xam bu mag. Daara Kaamil ànd na ak yoon wi denc patrimoine bu bind islamique ci Senegaal."
+    },
+    "imageUrl": "/images/objects/dk-salle-manuscrits.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/dk-salle-manuscrits.svg",
+    "audioUrl": {
+      "fr": "/audio/dk-salle-manuscrits-fr.mp3",
+      "en": "/audio/dk-salle-manuscrits-en.mp3",
+      "wo": "/audio/dk-salle-manuscrits-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8694, "lng": -15.8845 },
+    "relatedObjects": ["dk-bibliotheque", "kxy-manuscrits"],
+    "tags": ["manuscrits", "shuruh", "ijaza", "conservation", "islamique"],
+    "featured": false,
+    "displayOrder": 2
+  },
+  {
+    "id": "dk-mausolee-3e-khalife",
+    "siteId": "daara-kaamil",
+    "qrCode": "DK-003",
+    "type": "mausolée",
+    "title": {
+      "fr": "Mausolée du troisième Khalife",
+      "en": "Mausoleum of the third Khalife",
+      "wo": "Mausolée Khalife bu ñett bi"
+    },
+    "shortDescription": {
+      "fr": "Les quatre salles du Daara Kaamil sont organisées autour du mausolée du troisième Khalife Général des Mourides.",
+      "en": "The four rooms of Daara Kaamil are organized around the mausoleum of the third Khalife Général of the Mourides.",
+      "wo": "Ñett-fukk-ak-juróom dëkk-dëkk yu Daara Kaamil ëmb na mausolée Khalife bu ñett bi."
+    },
+    "fullDescription": {
+      "fr": "Le Daara Kaamil est architecturalement organisé autour du mausolée du troisième Khalife Général des Mourides, Serigne Abdoul Ahad Mbacké (1914–1989), fils de Cheikh Ahmadou Bamba. Ses quatre salles entourent ce lieu de sépulture, faisant du Daara Kaamil à la fois un centre de savoir et un lieu de mémoire et de dévotion. Serigne Abdoul Ahad Mbacké est notamment connu pour avoir développé la présence internationale de la Muridiyya et pour avoir ouvert la confrérie aux influences modernes.",
+      "en": "Daara Kaamil is architecturally organized around the mausoleum of the third Khalife Général of the Mourides, Serigne Abdoul Ahad Mbacké (1914–1989), son of Cheikh Ahmadou Bamba. Its four rooms surround this burial place, making Daara Kaamil both a center of knowledge and a place of memory and devotion. Serigne Abdoul Ahad Mbacké is notably known for having developed the international presence of the Muridiyya and for opening the brotherhood to modern influences.",
+      "wo": "Daara Kaamil mel na jàmano ci mausolée Khalife bu ñett bi, Serigne Abdoul Ahad Mbacké (1914–1989), doom Cheikh Ahmadou Bamba. Ñett-fukk-ak-juróom dëkk-dëkk yi ëmb na kër pemb bi, te Daara Kaamil am na jëm ci xam-xam ak pemb."
+    },
+    "historicalContext": {
+      "fr": "Serigne Abdoul Ahad Mbacké (1915-1989), troisième Khalife Général des Mourides (1968–1989), a présidé la confrérie durant une période de transformation profonde. Il a notamment initié le premier Magal officiel en France (1975) et renforcé les relations entre la Muridiyya et la diaspora sénégalaise en Europe et aux États-Unis.",
+      "en": "Serigne Abdoul Ahad Mbacké (1915-1989), third Khalife Général of the Mourides (1968–1989), presided over the brotherhood during a period of profound transformation. He notably initiated the first official Magal in France (1975) and strengthened relations between the Muridiyya and the Senegalese diaspora in Europe and the United States.",
+      "wo": "Serigne Abdoul Ahad Mbacké (1915-1989), Khalife Général gu ñett (1968–1989), mu dëkk Muridiyya ci simb bu yokkee. Mu daanël premier Magal officiel ci France (1975) ak tëral yoon wi Muridiyya ak diaspora."
+    },
+    "imageUrl": "/images/objects/dk-mausolee-3e-khalife.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/dk-mausolee-3e-khalife.svg",
+    "audioUrl": {
+      "fr": "/audio/dk-mausolee-3e-khalife-fr.mp3",
+      "en": "/audio/dk-mausolee-3e-khalife-en.mp3",
+      "wo": "/audio/dk-mausolee-3e-khalife-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8695, "lng": -15.8846 },
+    "relatedObjects": ["dk-bibliotheque", "gmt-mausolee-cab", "gmt-mausolee-fallou"],
+    "tags": ["mausolée", "Khalife", "Serigne Abdoul Ahad", "1989", "diaspora"],
+    "featured": false,
+    "displayOrder": 3
+  },
+  {
+    "id": "dk-vue-ensemble",
+    "siteId": "daara-kaamil",
+    "qrCode": "DK-004",
+    "type": "lieu",
+    "title": {
+      "fr": "Vue d'ensemble — Daara Kaamil",
+      "en": "Overview — Daara Kaamil",
+      "wo": "Xool ci kanam — Daara Kaamil"
+    },
+    "shortDescription": {
+      "fr": "Bibliothèque religieuse de Touba fondée en 1977, entre la grande mosquée et le cimetière, gardienne du savoir mouride.",
+      "en": "Religious library of Touba founded in 1977, between the great mosque and the cemetery, guardian of Mouride knowledge.",
+      "wo": "Librairie yu diine ci Tuubaa daanël ci 1977, ci kaw jàmano ak pemb bi, denc xam Muridiyya."
+    },
+    "fullDescription": {
+      "fr": "Le Daara Kaamil est une institution religieuse et culturelle de premier plan dans la ville sainte de Touba. Situé stratégiquement entre la Grande Mosquée et le cimetière, il occupe un espace symbolique fort au cœur de la cité mouride. Fondé en 1977, il est composé de quatre salles organisées autour du mausolée du troisième Khalife Général. Il remplit une double mission : conserver le patrimoine écrit de la Muridiyya et servir de lieu d'enseignement et de transmission du savoir islamique.",
+      "en": "Daara Kaamil is a leading religious and cultural institution in the holy city of Touba. Strategically located between the Great Mosque and the cemetery, it occupies a powerful symbolic space at the heart of the Mouride city. Founded in 1977, it consists of four rooms organized around the mausoleum of the third Khalife Général. It fulfills a dual mission: preserving the written heritage of the Muridiyya and serving as a place of teaching and transmission of Islamic knowledge.",
+      "wo": "Daara Kaamil mooy benn jàmano yu xam-xam ak diine bu mag ci Tuubaa. Nekk ci kaw jàmano bu mag ak pemb bi, mu am rang bu xam-xam ci biir dëkk Mouride. Daanël ci 1977, am na ñett-fukk-ak-juróom dëkk-dëkk ëmb mausolée Khalife bu ñett bi."
+    },
+    "historicalContext": {
+      "fr": "La fondation du Daara Kaamil en 1977 s'inscrit dans le Khalifat de Serigne Abdoul Ahad Mbacké (1968–1989), période caractérisée par une forte croissance de la Muridiyya et un effort de structuration de ses institutions. Sa localisation entre la mosquée et le cimetière, deux espaces fondamentaux de la vie musulmane, souligne son rôle de pont entre le vivant et la mémoire.",
+      "en": "The foundation of Daara Kaamil in 1977 falls within the Khalifate of Serigne Abdoul Ahad Mbacké (1968–1989), a period characterized by strong growth of the Muridiyya and efforts to structure its institutions. Its location between the mosque and the cemetery, two fundamental spaces of Muslim life, underlines its role as a bridge between the living and memory.",
+      "wo": "Daanël Daara Kaamil ci 1977 nekk na ci Khalifat Serigne Abdoul Ahad Mbacké (1968–1989), simb bu yokkee Muridiyya. Yoon wi nekk ci kaw jàmano ak pemb bi wone jëm bi mu am ci nguur ak taarix."
+    },
+    "imageUrl": "/images/objects/dk-vue-ensemble.svg",
+    "thumbnailUrl": "/images/objects/thumbnails/dk-vue-ensemble.svg",
+    "audioUrl": {
+      "fr": "/audio/dk-vue-ensemble-fr.mp3",
+      "en": "/audio/dk-vue-ensemble-en.mp3",
+      "wo": "/audio/dk-vue-ensemble-wo.mp3"
+    },
+    "coordinates": { "lat": 14.8695, "lng": -15.8845 },
+    "relatedObjects": ["dk-bibliotheque", "dk-salle-manuscrits", "dk-mausolee-3e-khalife"],
+    "tags": ["bibliothèque", "Touba", "1977", "patrimoine", "savoir"],
+    "featured": true,
+    "displayOrder": 4
+  }
+]

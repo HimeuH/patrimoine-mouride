@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="wood-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7C2D12"/>
+      <stop offset="50%" style="stop-color:#92400E"/>
+      <stop offset="100%" style="stop-color:#C2410C"/>
+    </linearGradient>
+    <pattern id="wood-grain" patternUnits="userSpaceOnUse" width="50" height="50">
+      <path d="M0,25 Q12.5,20 25,25 T50,25" stroke="#78350F" stroke-width="0.5" fill="none" opacity="0.3"/>
+      <path d="M0,35 Q12.5,30 25,35 T50,35" stroke="#78350F" stroke-width="0.5" fill="none" opacity="0.3"/>
+    </pattern>
+    <radialGradient id="face-highlight">
+      <stop offset="0%" style="stop-color:#FB923C;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#EA580C;stop-opacity:1"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background with wood texture -->
+  <rect width="100%" height="100%" fill="url(#wood-bg)"/>
+  <rect width="100%" height="100%" fill="url(#wood-grain)"/>
+  
+  <!-- Decorative top piece (crown/headdress) -->
+  <g id="headdress">
+    <rect x="130" y="80" width="140" height="50" rx="5" fill="#F59E0B" opacity="0.85"/>
+    <path d="M140,85 L150,70 L160,85 M180,85 L190,70 L200,85 M220,85 L230,70 L240,85 M260,85 L270,70 L280,85" 
+          stroke="#DC2626" stroke-width="3" fill="none"/>
+    <circle cx="165" cy="105" r="4" fill="#DC2626"/>
+    <circle cx="200" cy="105" r="4" fill="#DC2626"/>
+    <circle cx="235" cy="105" r="4" fill="#DC2626"/>
+  </g>
+  
+  <!-- Main mask face -->
+  <g id="mask-face">
+    <!-- Face oval with highlight -->
+    <ellipse cx="200" cy="220" rx="110" ry="145" fill="url(#face-highlight)" stroke="#7C2D12" stroke-width="3"/>
+    
+    <!-- Facial scarification marks -->
+    <path d="M140,185 L160,185 M240,185 L260,185" stroke="#7C2D12" stroke-width="2.5"/>
+    <path d="M145,195 L165,195 M235,195 L255,195" stroke="#7C2D12" stroke-width="2"/>
+    <path d="M150,205 L170,205 M230,205 L250,205" stroke="#7C2D12" stroke-width="2"/>
+    
+    <!-- Eyes - almond shaped -->
+    <g id="eyes">
+      <ellipse cx="165" cy="210" rx="18" ry="28" fill="#1C1917" stroke="#000" stroke-width="1"/>
+      <ellipse cx="165" cy="205" rx="8" ry="12" fill="#FFF" opacity="0.4"/>
+      
+      <ellipse cx="235" cy="210" rx="18" ry="28" fill="#1C1917" stroke="#000" stroke-width="1"/>
+      <ellipse cx="235" cy="205" rx="8" ry="12" fill="#FFF" opacity="0.4"/>
+    </g>
+    
+    <!-- Nose -->
+    <path d="M200,220 L195,250 Q200,255 205,250 Z" fill="#C2410C" stroke="#7C2D12" stroke-width="2"/>
+    <ellipse cx="192" cy="250" rx="4" ry="6" fill="#7C2D12"/>
+    <ellipse cx="208" cy="250" rx="4" ry="6" fill="#7C2D12"/>
+    
+    <!-- Mouth - slight smile -->
+    <path d="M160,275 Q200,290 240,275" stroke="#1C1917" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M165,280 Q200,288 235,280" stroke="#7C2D12" stroke-width="2" fill="none"/>
+    
+    <!-- Chin marks -->
+    <line x1="190" y1="330" x2="190" y2="345" stroke="#7C2D12" stroke-width="2"/>
+    <line x1="200" y1="335" x2="200" y2="350" stroke="#7C2D12" stroke-width="2"/>
+    <line x1="210" y1="330" x2="210" y2="345" stroke="#7C2D12" stroke-width="2"/>
+  </g>
+  
+  <!-- Decorative geometric patterns on sides -->
+  <g id="patterns" opacity="0.6">
+    <circle cx="120" cy="240" r="8" fill="#F59E0B"/>
+    <circle cx="280" cy="240" r="8" fill="#F59E0B"/>
+    <path d="M110,260 L120,270 L110,280 L100,270 Z" fill="#DC2626"/>
+    <path d="M290,260 L300,270 L290,280 L280,270 Z" fill="#DC2626"/>
+  </g>
+  
+  <!-- Title and origin text -->
+  <text x="200" y="435" text-anchor="middle" fill="white" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="1">
+    Masque Gelede
+  </text>
+  <text x="200" y="465" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" opacity="0.95">
+    Nigeria • Yoruba • XXe siècle
+  </text>
+</svg>

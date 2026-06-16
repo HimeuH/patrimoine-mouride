@@ -1,0 +1,205 @@
+{
+  "common": {
+    "appName": "Mouride Heritage",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "back": "Back",
+    "close": "Close",
+    "share": "Share",
+    "offline": "Offline",
+    "online": "Online"
+  },
+  "nav": {
+    "home": "Home",
+    "sites": "Sites",
+    "map": "Map",
+    "scan": "Scan",
+    "about": "About",
+    "language": "Language"
+  },
+  "home": {
+    "hero": {
+      "title": "Mouride Heritage",
+      "subtitle": "Discover the cultural and religious sites of the Muridiyya — on-site or online"
+    },
+    "ctaScan": "Scan a QR code",
+    "stats": {
+      "sites": "Heritage sites",
+      "objects": "Points of interest",
+      "languages": "Languages"
+    },
+    "sites": "Our sites",
+    "featured": "Discover",
+    "startExploring": "Explore online",
+    "features": {
+      "title": "Two ways to visit",
+      "qr": {
+        "title": "On-site visit",
+        "description": "Scan QR codes on location to access rich content."
+      },
+      "map": {
+        "title": "Virtual visit",
+        "description": "Explore the sites from home with the interactive map."
+      },
+      "offline": {
+        "title": "Offline mode",
+        "description": "Stay connected to heritage even without internet."
+      }
+    },
+    "finalCta": {
+      "title": "Explore Muridiyya Heritage",
+      "subtitle": "Browse sites online or prepare your visit to Touba.",
+      "primary": "View sites",
+      "secondary": "Open map",
+      "admin": "Admin (demo)"
+    }
+  },
+  "sites": {
+    "title": "Heritage sites",
+    "subtitle": "Three emblematic Muridiyya sites in Touba",
+    "filter": {
+      "all": "All",
+      "mosquée": "Mosques",
+      "musée": "Museums",
+      "bibliothèque": "Libraries"
+    },
+    "objectCount": "{{count}} point of interest",
+    "objectCount_plural": "{{count}} points of interest",
+    "explore": "Explore this site",
+    "visitOnsite": "Plan my visit",
+    "visitOnline": "Visit online"
+  },
+  "object": {
+    "description": "Description",
+    "historicalContext": "Historical context",
+    "type": "Type",
+    "site": "Site",
+    "period": "Period",
+    "style": "Architectural style",
+    "location": "Location",
+    "playAudio": "Play audio guide",
+    "pauseAudio": "Pause",
+    "qr": "QR code for this object",
+    "related": "See also",
+    "ar": "View in augmented reality",
+    "share": "Share",
+    "types": {
+      "lieu": "Place",
+      "objet": "Object",
+      "mausolée": "Mausoleum",
+      "manuscrit": "Manuscript",
+      "architecture": "Architecture",
+      "espace": "Space"
+    }
+  },
+  "map": {
+    "title": "Map of Mouride sites",
+    "subtitle": "Touba — Holy city of the Muridiyya",
+    "filter": {
+      "all": "All sites",
+      "mosquée": "Mosques",
+      "musée": "Museums",
+      "bibliothèque": "Libraries"
+    },
+    "clickPin": "Click a marker to learn more",
+    "viewObject": "View details",
+    "viewSite": "View site"
+  },
+  "about": {
+    "title": "About",
+    "intro": "Mouride Heritage is a digital visit platform for the cultural and religious sites of the Muridiyya brotherhood, accessible on-site (QR codes) or online (interactive map).",
+    "projectTitle": "The project",
+    "projectCopy": "Mouride Heritage is a digital platform dedicated to the discovery and preservation of the cultural and religious sites of the Muridiyya brotherhood — accessible on-site via QR codes or remotely through virtual navigation.",
+    "sitesTitle": "The sites",
+    "organizersTitle": "Project leads",
+    "organizers": "Al Khadimi Islamic Museum · Maison du Patrimoine Cheikh Ahmadou Bamba",
+    "featuresTitle": "Features",
+    "featureQR": "Scan QR codes on-site for enriched content.",
+    "featureAudio": "Audio guides in French, English and Wolof.",
+    "featureOffline": "Offline mode for visits without internet.",
+    "featureMap": "Interactive map of Touba sites.",
+    "contactTitle": "Contact",
+    "contactCopy": "For any inquiry or collaboration, contact the Maison du Patrimoine Cheikh Ahmadou Bamba."
+  },
+  "scanner": {
+    "title": "Scan a QR code",
+    "instruction": "Point the camera at the QR code of the site or object",
+    "manualEntry": "Manual entry",
+    "demoCodes": "Demo codes",
+    "status": {
+      "initializing": "Initializing camera…",
+      "scanning": "Point the camera at the QR code",
+      "stopped": "Scanner paused",
+      "error": "Unable to start scanner"
+    },
+    "permissionHint": "Allow camera access to scan QR codes",
+    "permissionDenied": "Camera permission denied",
+    "noCamera": "No camera detected",
+    "invalidCode": "Invalid code"
+  },
+  "audio": {
+    "speed": "Speed",
+    "volume": "Volume",
+    "download": "Download",
+    "progress": "Audio progress",
+    "loading": "Loading audio",
+    "error": "Playback error",
+    "selectMode": "Choose audio type:",
+    "professional": "Professional",
+    "synthetic": "Text-to-speech",
+    "professionalGuide": "Audio guide",
+    "ttsNote": "This is a synthesized voice reading the object description."
+  },
+  "accessibility": {
+    "skipToContent": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "currentPage": "Current page"
+  },
+  "errors": {
+    "network": "Network connection problem",
+    "notFound": "Content not found",
+    "unknown": "Unknown error"
+  },
+  "pwa": {
+    "installTitle": "Install Mouride Heritage on your home screen",
+    "ios": {
+      "step1": "Tap the share icon at the bottom of Safari.",
+      "step2": "Choose \"Add to Home Screen\".",
+      "step3": "Confirm by tapping \"Add\".",
+      "ok": "Got it"
+    },
+    "android": {
+      "hint": "Tap \"Install\" to pin the app to your home screen.",
+      "install": "Install"
+    }
+  },
+  "ar": {
+    "title": "Augmented reality preview",
+    "modelLabel": "Virtual model",
+    "models": {
+      "cube": "Cube",
+      "sphere": "Sphere",
+      "torus": "Torus"
+    },
+    "capture": "Take a photo",
+    "preview": "Preview",
+    "share": "Share",
+    "reset": "Reset",
+    "previewAlt": "AR preview",
+    "note": "AR prototype. A full version will include 3D models of Mouride architecture.",
+    "shareText": "Discover this Mouride heritage site in augmented reality!"
+  },
+  "tts": {
+    "readAloud": "Read aloud",
+    "audioDescription": "Audio description",
+    "speaking": "Playing...",
+    "play": "Play",
+    "pause": "Pause",
+    "stop": "Stop",
+    "speed": "Speed",
+    "volume": "Volume",
+    "notSupported": "Text-to-speech is not supported by this browser"
+  }
+}

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+    <defs>
+        <radialGradient id="akuaba-bg">
+            <stop offset="0%" style="stop-color:#A0826D"/>
+            <stop offset="100%" style="stop-color:#8B4513"/>
+        </radialGradient>
+        <linearGradient id="wood-polish-akua" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#D4A574"/>
+            <stop offset="50%" style="stop-color:#A0826D"/>
+            <stop offset="100%" style="stop-color:#8B7355"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background -->
+    <rect width="100%" height="100%" fill="url(#akuaba-bg)"/>
+
+    <!-- Akan Akua'ba Fertility Doll -->
+    <g id="akuaba-doll">
+        <!-- Characteristic large circular/disc head -->
+        <circle cx="200" cy="160" r="90" fill="url(#wood-polish-akua)" stroke="#1C1917" stroke-width="3"/>
+
+        <!-- Concentric circles on head (decorative pattern) -->
+        <circle cx="200" cy="160" r="75" fill="none" stroke="#6B4D3F" stroke-width="2" opacity="0.5"/>
+        <circle cx="200" cy="160" r="60" fill="none" stroke="#6B4D3F" stroke-width="2" opacity="0.5"/>
+
+        <!-- Face - minimalist, geometric -->
+        <g id="face">
+            <!-- Horizontal line for eyes -->
+            <line x1="165" y1="155" x2="235" y2="155" stroke="#1C1917" stroke-width="3"/>
+            <circle cx="175" cy="155" r="4" fill="#1C1917"/>
+            <circle cx="225" cy="155" r="4" fill="#1C1917"/>
+
+            <!-- Nose - small triangle or line -->
+            <line x1="200" y1="160" x2="200" y2="175" stroke="#1C1917" stroke-width="2"/>
+
+            <!-- Mouth - simple line -->
+            <line x1="190" y1="185" x2="210" y2="185" stroke="#1C1917" stroke-width="2"/>
+        </g>
+
+        <!-- Decorative forehead marks (cultural symbols) -->
+        <circle cx="200" cy="120" r="6" fill="#DC2626"/>
+        <circle cx="185" cy="130" r="4" fill="#6B4D3F" opacity="0.7"/>
+        <circle cx="215" cy="130" r="4" fill="#6B4D3F" opacity="0.7"/>
+
+        <!-- Neck - cylindrical/rectangular -->
+        <rect x="185" y="245" width="30" height="35" rx="5" fill="#A0826D" stroke="#1C1917" stroke-width="2"/>
+
+        <!-- Ring/collar at neck -->
+        <ellipse cx="200" cy="255" rx="20" ry="5" fill="#6B4D3F" opacity="0.8"/>
+        <ellipse cx="200" cy="270" rx="20" ry="5" fill="#6B4D3F" opacity="0.8"/>
+
+        <!-- Body - simplified rectangular form -->
+        <rect x="180" y="280" width="40" height="90" rx="5" fill="#A0826D" stroke="#1C1917" stroke-width="2"/>
+
+        <!-- Horizontal decorative lines on body -->
+        <line x1="185" y1="310" x2="215" y2="310" stroke="#6B4D3F" stroke-width="2"/>
+        <line x1="185" y1="330" x2="215" y2="330" stroke="#6B4D3F" stroke-width="2"/>
+        <line x1="185" y1="350" x2="215" y2="350" stroke="#6B4D3F" stroke-width="2"/>
+
+        <!-- Arms - small stumps or absent (characteristic feature) -->
+        <rect x="145" y="290" width="30" height="12" rx="6" fill="#8B7355" stroke="#1C1917" stroke-width="2"/>
+        <rect x="225" y="290" width="30" height="12" rx="6" fill="#8B7355" stroke="#1C1917" stroke-width="2"/>
+
+        <!-- Base/feet -->
+        <rect x="185" y="370" width="30" height="15" rx="3" fill="#6B4D3F" stroke="#1C1917" stroke-width="2"/>
+
+        <!-- Decorative elements -->
+        <g id="decorations" opacity="0.6">
+            <circle cx="130" cy="160" r="8" fill="#DC2626"/>
+            <circle cx="270" cy="160" r="8" fill="#DC2626"/>
+            <path d="M120,180 L130,190 L120,200 L110,190 Z" fill="#FFF" opacity="0.7"/>
+            <path d="M280,180 L290,190 L280,200 L270,190 Z" fill="#FFF" opacity="0.7"/>
+        </g>
+    </g>
+
+    <!-- Title -->
+    <text x="200" y="435" text-anchor="middle" fill="#1C1917" font-family="Georgia, serif" font-size="32" font-weight="bold">
+    Poupée Akua'ba
+    </text>
+    <text x="200" y="467" text-anchor="middle" fill="#1C1917" font-family="Arial, sans-serif" font-size="18">
+    Ghana • Akan • XXe siècle
+    </text>
+</svg>

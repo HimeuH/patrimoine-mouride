@@ -1,0 +1,45 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #1a5c38;
+  --color-secondary: #0f2218;
+  --color-accent: #c9a84c;
+  --color-background: #faf7f0;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+html { scroll-behavior: smooth; }
+
+/* Focus styles */
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.container { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.gradient-text { background: linear-gradient(90deg, #1a5c38, #2d8a58, #c9a84c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.glass-effect { backdrop-filter: blur(8px); background: rgba(255,255,255,0.7); }
+
+/* Scrollbar */
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: #d4d4d4; border-radius: 9999px; }
+*::-webkit-scrollbar-thumb:hover { background: #bdbdbd; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+}
+

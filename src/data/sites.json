@@ -1,0 +1,86 @@
+[
+  {
+    "id": "grande-mosquee-touba",
+    "name": {
+      "fr": "Grande Mosquée de Touba",
+      "en": "Great Mosque of Touba",
+      "wo": "Jàmano bu mag bu Tuubaa"
+    },
+    "type": "mosquée",
+    "shortDescription": {
+      "fr": "Joyau de l'architecture islamique africaine, cœur spirituel de la Muridiyya, inaugurée en 1963.",
+      "en": "A jewel of African Islamic architecture, spiritual heart of the Muridiyya, inaugurated in 1963.",
+      "wo": "Sunu yëkëti bu rafet ci diine, kër bu xam-xam ak ruuh Muridiyya, daanu ci 1963."
+    },
+    "fullDescription": {
+      "fr": "La Grande Mosquée de Touba est l'édifice religieux central de la confrérie mouride. Sa construction a été décidée par Cheikh Ahmadou Bamba en 1926, un an avant sa disparition. L'architecte Mohamed Gorgui Seyni Gueye a conçu un chef-d'œuvre alliant harmonieusement les styles mauresque et soudanais. La mosquée a été inaugurée le 7 juin 1963 par le Khalife Cheikh Mouhamed Fadel en présence du président Léopold Sédar Senghor. Elle est dotée de cinq minarets dont le plus haut, le minaret Lamp Fall, culmine à 86,80 mètres. Son intérieur est orné de marbre bleu et d'albâtre. Elle peut accueillir 6 000 fidèles et est classée parmi les 25 plus belles mosquées du monde. Elle abrite les mausolées de Cheikh Ahmadou Bamba, Serigne Fallou Mbacké, Serigne Saliou Mbacké et Serigne Abdou Khadre.",
+      "en": "The Great Mosque of Touba is the central religious edifice of the Muridiyya brotherhood. Its construction was decided by Cheikh Ahmadou Bamba in 1926, one year before his passing. Architect Mohamed Gorgui Seyni Gueye designed a masterpiece harmoniously blending Moorish and Sudanese styles. The mosque was inaugurated on June 7, 1963 by Khalife Cheikh Mouhamed Fadel in the presence of President Léopold Sédar Senghor. It has five minarets, the tallest being the Lamp Fall minaret at 86.80 meters. Its interior is adorned with blue marble and alabaster. It can accommodate 6,000 worshippers and is ranked among the 25 most beautiful mosques in the world. It houses the mausoleums of Cheikh Ahmadou Bamba, Serigne Fallou Mbacké, Serigne Saliou Mbacké and Serigne Abdou Khadre.",
+      "wo": "Jàmano bu mag bu Tuubaa mooy kër bu diine bu mag ci Muridiyya. Cheikh Ahmadou Bamba daanël ko ci 1926, at bu njëkk gu muy jëm ci yoon wi. Architecte Mohamed Gorgui Seyni Gueye defar na benn ooto bu rafet bu bokk ak style mauresque ak soudanais. Dañu ko daanu ci 7 juin 1963 ci Khalife Cheikh Mouhamed Fadel ak Léopold Sédar Senghor. Am na ñaari-juróom minaret, bu mag ci ñoom mooy Lamp Fall, mu jeex ci 86,80 mètre. Ci biir bi, dañu ko tëral ak marbre bu xonq ak albâtre. Mu mëna fay 6 000 nit, te dañu ko bind ci 25 jàmano yu rafet ci asamaan."
+    },
+    "location": {
+      "city": "Touba",
+      "country": "Sénégal",
+      "coordinates": { "lat": 14.8700, "lng": -15.8833 }
+    },
+    "coverImageUrl": "/images/sites/grande-mosquee-touba.svg",
+    "thumbnailUrl": "/images/sites/thumbnails/grande-mosquee-touba.svg",
+    "featured": true,
+    "objectCount": 8
+  },
+  {
+    "id": "musee-fathul-fatah",
+    "name": {
+      "fr": "Musée Fathul Fatah — Keur Xassida yi",
+      "en": "Fathul Fatah Museum — Keur Xassida yi",
+      "wo": "Musée Fathul Fatah — Kër Xassida yi"
+    },
+    "type": "musée",
+    "shortDescription": {
+      "fr": "Temple de mémoire inauguré en août 2025, dédié aux manuscrits et à l'héritage spirituel de Serigne Touba.",
+      "en": "Temple of memory inaugurated in August 2025, dedicated to the manuscripts and spiritual heritage of Serigne Touba.",
+      "wo": "Kër taarix wu daanu ci août 2025, mujj ak xassida yi ak jëm Serigne Tuubaa."
+    },
+    "fullDescription": {
+      "fr": "Le Musée Fathul Fatah, connu sous le nom de Keur Xassida yi, est un espace patrimonial inauguré le 9 août 2025 à Touba. Ce musée est entièrement consacré à l'héritage culturel et spirituel de Cheikh Ahmadou Bamba Mbacké, fondateur de la Muridiyya. Il abrite des manuscrits originaux des Xassaids — les poèmes soufis composés par le Cheikh —, ses premiers écrits, ainsi que des objets de la vie quotidienne de son époque. Ce lieu est décrit comme un temple de mémoire où histoire, culture et spiritualité mouride se croisent, offrant aux visiteurs une plongée dans l'univers intellectuel et mystique de Serigne Touba.",
+      "en": "The Fathul Fatah Museum, known as Keur Xassida yi, is a heritage space inaugurated on August 9, 2025 in Touba. This museum is entirely dedicated to the cultural and spiritual heritage of Cheikh Ahmadou Bamba Mbacké, founder of the Muridiyya. It houses original manuscripts of the Xassaids — the Sufi poems composed by the Sheikh —, his first writings, and objects from daily life of his era. This place is described as a temple of memory where Mouride history, culture and spirituality intersect.",
+      "wo": "Musée Fathul Fatah, xam-xam ne Kër Xassida yi, mooy kër patrimoine wu daanu ci 9 août 2025 ci Tuubaa. Musée bii mujj ak jëm ak xam-xam Cheikh Ahmadou Bamba Mbacké, boroom Muridiyya. Am na xassida yu njëkk, bind yi dëkk-dëkk, ak njëkël yu nguur bi. Kër bii daay wone taarix, xam-xam ak ruuh Muridiyya."
+    },
+    "location": {
+      "city": "Touba",
+      "country": "Sénégal",
+      "coordinates": { "lat": 14.8688, "lng": -15.8820 }
+    },
+    "coverImageUrl": "/images/sites/musee-fathul-fatah.svg",
+    "thumbnailUrl": "/images/sites/thumbnails/musee-fathul-fatah.svg",
+    "featured": true,
+    "objectCount": 4
+  },
+  {
+    "id": "daara-kaamil",
+    "name": {
+      "fr": "Daara Kaamil — Bibliothèque de Touba",
+      "en": "Daara Kaamil — Touba Library",
+      "wo": "Daara Kaamil — Librairie bu Tuubaa"
+    },
+    "type": "bibliothèque",
+    "shortDescription": {
+      "fr": "Bibliothèque fondée en 1977, gardienne des Qasidas de Cheikh Ahmadou Bamba, entre la mosquée et le cimetière de Touba.",
+      "en": "Library founded in 1977, keeper of Cheikh Ahmadou Bamba's Qasidas, between the mosque and the cemetery of Touba.",
+      "wo": "Librairie daanël ci 1977, denc xassida yi Cheikh Ahmadou Bamba, ci kaw jàmano ak pemb bi."
+    },
+    "fullDescription": {
+      "fr": "Le Daara Kaamil est une bibliothèque religieuse située entre la Grande Mosquée et le cimetière de Touba. Fondé en 1977, cet établissement conserve des collections de Qasidas — poèmes religieux composés de versets coraniques — écrits par Cheikh Ahmadou Bamba Mbacké. Le bâtiment est composé de quatre salles organisées autour du mausolée du troisième Khalife. Le Daara Kaamil est un lieu de préservation et de transmission du savoir islamique et mouride, accessible aux chercheurs, aux étudiants et aux fidèles souhaitant approfondir leur connaissance de l'héritage du fondateur de la Muridiyya.",
+      "en": "Daara Kaamil is a religious library located between the Great Mosque and the cemetery of Touba. Founded in 1977, this establishment preserves collections of Qasidas — religious poems composed of Quranic verses — written by Cheikh Ahmadou Bamba Mbacké. The building consists of four rooms organized around the mausoleum of the third Khalife. Daara Kaamil is a place for the preservation and transmission of Islamic and Mouride knowledge.",
+      "wo": "Daara Kaamil mooy librairie yu diine bu nekk ci kaw jàmano bu mag ak pemb bi ci Tuubaa. Dañu ko daanël ci 1977, mu denc xassida yu Cheikh Ahmadou Bamba Mbacké. Kër bi am na ñett-fukk-ak-juróom dëkk-dëkk yu ëmb mausolée bu Khalife bu ñett bi. Daara Kaamil mooy kër xam-xam ak jàmm yu diine ak Muridiyya."
+    },
+    "location": {
+      "city": "Touba",
+      "country": "Sénégal",
+      "coordinates": { "lat": 14.8695, "lng": -15.8845 }
+    },
+    "coverImageUrl": "/images/sites/daara-kaamil.svg",
+    "thumbnailUrl": "/images/sites/thumbnails/daara-kaamil.svg",
+    "featured": true,
+    "objectCount": 4
+  }
+]

@@ -1,0 +1,205 @@
+{
+  "common": {
+    "appName": "Patrimoine Mouride",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "back": "Retour",
+    "close": "Fermer",
+    "share": "Partager",
+    "offline": "Hors ligne",
+    "online": "En ligne"
+  },
+  "nav": {
+    "home": "Accueil",
+    "sites": "Sites",
+    "map": "Carte",
+    "scan": "Scanner",
+    "about": "À propos",
+    "language": "Langue"
+  },
+  "home": {
+    "hero": {
+      "title": "Patrimoine Mouride",
+      "subtitle": "Découvrez les sites culturels et religieux de la Muridiyya — en visite physique ou en ligne"
+    },
+    "ctaScan": "Scanner un QR code",
+    "stats": {
+      "sites": "Sites patrimoniaux",
+      "objects": "Points d'intérêt",
+      "languages": "Langues"
+    },
+    "sites": "Nos sites",
+    "featured": "À découvrir",
+    "startExploring": "Explorer en ligne",
+    "features": {
+      "title": "Deux façons de visiter",
+      "qr": {
+        "title": "Visite physique",
+        "description": "Scannez les QR codes sur place pour accéder aux contenus enrichis."
+      },
+      "map": {
+        "title": "Visite virtuelle",
+        "description": "Explorez les sites depuis chez vous grâce à la carte interactive."
+      },
+      "offline": {
+        "title": "Mode hors ligne",
+        "description": "Restez connecté au patrimoine même sans internet."
+      }
+    },
+    "finalCta": {
+      "title": "Explorez le patrimoine de la Muridiyya",
+      "subtitle": "Parcourez les sites en ligne ou préparez votre visite à Touba.",
+      "primary": "Voir les sites",
+      "secondary": "Ouvrir la carte",
+      "admin": "Espace admin (démo)"
+    }
+  },
+  "sites": {
+    "title": "Sites patrimoniaux",
+    "subtitle": "Trois lieux emblématiques de la Muridiyya à Touba",
+    "filter": {
+      "all": "Tous",
+      "mosquée": "Mosquées",
+      "musée": "Musées",
+      "bibliothèque": "Bibliothèques"
+    },
+    "objectCount": "{{count}} point d'intérêt",
+    "objectCount_plural": "{{count}} points d'intérêt",
+    "explore": "Explorer ce site",
+    "visitOnsite": "Préparer ma visite",
+    "visitOnline": "Visiter en ligne"
+  },
+  "object": {
+    "description": "Description",
+    "historicalContext": "Contexte historique",
+    "type": "Type",
+    "site": "Site",
+    "period": "Période",
+    "style": "Style architectural",
+    "location": "Localisation",
+    "playAudio": "Écouter le guide audio",
+    "pauseAudio": "Pause",
+    "qr": "QR code de cet objet",
+    "related": "À voir aussi",
+    "ar": "Voir en réalité augmentée",
+    "share": "Partager",
+    "types": {
+      "lieu": "Lieu",
+      "objet": "Objet",
+      "mausolée": "Mausolée",
+      "manuscrit": "Manuscrit",
+      "architecture": "Architecture",
+      "espace": "Espace"
+    }
+  },
+  "map": {
+    "title": "Carte des sites mourides",
+    "subtitle": "Touba — Ville sainte de la Muridiyya",
+    "filter": {
+      "all": "Tous les sites",
+      "mosquée": "Mosquées",
+      "musée": "Musées",
+      "bibliothèque": "Bibliothèques"
+    },
+    "clickPin": "Cliquez sur un marqueur pour en savoir plus",
+    "viewObject": "Voir le détail",
+    "viewSite": "Voir le site"
+  },
+  "about": {
+    "title": "À propos",
+    "intro": "Patrimoine Mouride est une plateforme de visite digitale des sites culturels et religieux de la confrérie Muridiyya, accessible en visite physique (QR codes) ou en ligne (carte interactive).",
+    "projectTitle": "Le projet",
+    "projectCopy": "Patrimoine Mouride est une plateforme numérique dédiée à la valorisation des sites culturels et religieux de la Muridiyya. Elle permet une visite enrichie en mode physique (QR codes sur site) ou en ligne (navigation virtuelle).",
+    "sitesTitle": "Les sites",
+    "organizersTitle": "Porteurs du projet",
+    "organizers": "Musée islamique Al Khadimi · Maison du Patrimoine Cheikh Ahmadou Bamba",
+    "featuresTitle": "Fonctionnalités",
+    "featureQR": "Scanner les QR codes sur place pour accéder aux contenus enrichis.",
+    "featureAudio": "Guides audio en français, anglais et wolof.",
+    "featureOffline": "Mode hors ligne pour les visites sans connexion.",
+    "featureMap": "Carte interactive des sites de Touba.",
+    "contactTitle": "Contact",
+    "contactCopy": "Pour toute question ou collaboration, contactez la Maison du Patrimoine Cheikh Ahmadou Bamba."
+  },
+  "scanner": {
+    "title": "Scanner un QR code",
+    "instruction": "Pointez la caméra vers le QR code du site ou de l'objet",
+    "manualEntry": "Saisie manuelle",
+    "demoCodes": "Codes de démo",
+    "status": {
+      "initializing": "Initialisation de la caméra…",
+      "scanning": "Pointez la caméra vers le code QR",
+      "stopped": "Scanner en pause",
+      "error": "Impossible de démarrer le scanner"
+    },
+    "permissionHint": "Autorisez l'accès à la caméra pour scanner les QR codes",
+    "permissionDenied": "Permission caméra refusée",
+    "noCamera": "Aucune caméra détectée",
+    "invalidCode": "Code invalide"
+  },
+  "audio": {
+    "speed": "Vitesse",
+    "volume": "Volume",
+    "download": "Télécharger",
+    "progress": "Progression audio",
+    "loading": "Chargement de l'audio",
+    "error": "Erreur de lecture",
+    "selectMode": "Choisir le type d'audio :",
+    "professional": "Professionnel",
+    "synthetic": "Synthèse vocale",
+    "professionalGuide": "Guide audio",
+    "ttsNote": "Ceci est une voix de synthèse qui lit la description de l'objet."
+  },
+  "accessibility": {
+    "skipToContent": "Aller au contenu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "currentPage": "Page en cours"
+  },
+  "errors": {
+    "network": "Problème de connexion réseau",
+    "notFound": "Contenu introuvable",
+    "unknown": "Erreur inconnue"
+  },
+  "pwa": {
+    "installTitle": "Installer Patrimoine Mouride sur votre écran d'accueil",
+    "ios": {
+      "step1": "Touchez l'icône de partage en bas de Safari.",
+      "step2": "Choisissez \"Ajouter à l'écran d'accueil\".",
+      "step3": "Validez en appuyant sur \"Ajouter\".",
+      "ok": "Compris"
+    },
+    "android": {
+      "hint": "Touchez \"Installer\" pour épingler l'application.",
+      "install": "Installer"
+    }
+  },
+  "ar": {
+    "title": "Aperçu en réalité augmentée",
+    "modelLabel": "Modèle virtuel",
+    "models": {
+      "cube": "Cube",
+      "sphere": "Sphère",
+      "torus": "Nœud"
+    },
+    "capture": "Prendre une photo",
+    "preview": "Prévisualisation",
+    "share": "Partager",
+    "reset": "Recommencer",
+    "previewAlt": "Aperçu AR",
+    "note": "Prototype AR. Une version complète intégrera des modèles 3D de l'architecture mouride.",
+    "shareText": "Découvrez ce site du patrimoine mouride en réalité augmentée !"
+  },
+  "tts": {
+    "readAloud": "Lire à haute voix",
+    "audioDescription": "Description audio",
+    "speaking": "En cours de lecture...",
+    "play": "Lire",
+    "pause": "Pause",
+    "stop": "Arrêter",
+    "speed": "Vitesse",
+    "volume": "Volume",
+    "notSupported": "La synthèse vocale n'est pas supportée par ce navigateur"
+  }
+}

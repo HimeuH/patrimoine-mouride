@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+    <defs>
+        <radialGradient id="gold-shine">
+            <stop offset="0%" style="stop-color:#FFD700"/>
+            <stop offset="50%" style="stop-color:#FFC700"/>
+            <stop offset="100%" style="stop-color:#B8860B"/>
+        </radialGradient>
+        <filter id="gold-glow">
+            <feGaussianBlur stdDeviation="2"/>
+            <feColorMatrix type="saturate" values="1.5"/>
+        </filter>
+    </defs>
+
+    <!-- Dark background to highlight gold -->
+    <rect width="100%" height="100%" fill="#696969"/>
+
+    <!-- Akan Gold Weight (Goldweight) -->
+    <g id="gold-weight">
+        <!-- Base/pedestal -->
+        <rect x="180" y="310" width="40" height="15" rx="3" fill="url(#gold-shine)" stroke="#8B6914" stroke-width="2"/>
+
+        <!-- Stem/handle -->
+        <rect x="190" y="250" width="20" height="65" rx="4" fill="url(#gold-shine)" stroke="#8B6914" stroke-width="2"/>
+
+        <!-- Decorative bands on stem -->
+        <ellipse cx="200" cy="270" rx="12" ry="4" fill="#B8860B"/>
+        <ellipse cx="200" cy="290" rx="12" ry="4" fill="#B8860B"/>
+
+        <!-- Main weight body (geometric animal - antelope/bird fusion) -->
+        <g id="weight-figure">
+            <!-- Body - stylized geometric form -->
+            <ellipse cx="200" cy="200" r="55" fill="url(#gold-shine)" stroke="#8B6914" stroke-width="2" filter="url(#gold-glow)"/>
+
+            <!-- Central sphere (larger) -->
+            <circle cx="200" cy="200" r="45" fill="#FFD700" stroke="#B8860B" stroke-width="2"/>
+            <circle cx="200" cy="200" r="35" fill="#FFC700"/>
+            <circle cx="185" cy="190" r="15" fill="#FFE55C" opacity="0.7"/>
+
+            <!-- Decorative patterns on sphere -->
+            <g id="patterns" stroke="#8B6914" stroke-width="1.5" fill="none">
+                <circle cx="200" cy="200" r="30"/>
+                <circle cx="200" cy="200" r="20"/>
+                <circle cx="200" cy="200" r="10"/>
+                <path d="M200,170 L200,230 M170,200 L230,200"/>
+            </g>
+
+            <!-- Geometric projections (representing animal features) -->
+            <!-- Horn/beak-like protrusions -->
+            <path d="M180,170 L170,145 L175,170 Z" fill="url(#gold-shine)" stroke="#8B6914" stroke-width="2"/>
+            <path d="M220,170 L230,145 L225,170 Z" fill="url(#gold-shine)" stroke="#8B6914" stroke-width="2"/>
+
+            <!-- Small decorative balls at tips -->
+            <circle cx="170" cy="145" r="6" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+            <circle cx="230" cy="145" r="6" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+
+            <!-- Side appendages (wings/legs stylized) -->
+            <ellipse cx="150" cy="200" rx="8" ry="25" fill="url(#gold-shine)" stroke="#8B6914" stroke-width="2"/>
+            <ellipse cx="250" cy="200" rx="8" ry="25" fill="url(#gold-shine)" stroke="#8B6914" stroke-width="2"/>
+
+            <!-- Bottom geometric elements -->
+            <circle cx="185" cy="235" r="8" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+            <circle cx="215" cy="235" r="8" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+        </g>
+
+        <!-- Ornamental details -->
+        <g id="ornaments">
+            <circle cx="200" cy="135" r="5" fill="#DC2626"/>
+            <circle cx="165" cy="160" r="4" fill="#B8860B" opacity="0.8"/>
+            <circle cx="235" cy="160" r="4" fill="#B8860B" opacity="0.8"/>
+        </g>
+
+        <!-- Shine/highlight effects -->
+        <ellipse cx="190" cy="185" rx="20" ry="25" fill="#FFFACD" opacity="0.4"/>
+    </g>
+
+    <!-- Shadow -->
+    <ellipse cx="200" cy="330" rx="50" ry="8" fill="#000" opacity="0.2"/>
+
+    <!-- Title -->
+    <text x="200" y="380" text-anchor="middle" fill="white" font-family="Georgia, serif" font-size="32" font-weight="bold">
+    Poids en Or Akan
+    </text>
+    <text x="200" y="412" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" opacity="0.95">
+    Ghana • XVIIe-XIXe siècle
+    </text>
+    <text x="200" y="440" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" opacity="0.8" font-style="italic">
+    (Système de pesée pour l'or)
+    </text>
+</svg>

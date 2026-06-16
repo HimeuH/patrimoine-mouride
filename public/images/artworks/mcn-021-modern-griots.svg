@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+    <defs>
+        <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#7C2D12"/>
+            <stop offset="50%" style="stop-color:#991B1B"/>
+            <stop offset="100%" style="stop-color:#7C2D12"/>
+        </linearGradient>
+        <pattern id="kente-pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+            <rect width="40" height="40" fill="#B45309"/>
+            <rect x="0" y="0" width="20" height="20" fill="#F59E0B"/>
+            <rect x="20" y="20" width="20" height="20" fill="#F59E0B"/>
+            <line x1="0" y1="20" x2="40" y2="20" stroke="#DC2626" stroke-width="2"/>
+        </pattern>
+        <radialGradient id="spotlight">
+            <stop offset="0%" style="stop-color:#FBBF24" stop-opacity="0.8"/>
+            <stop offset="100%" style="stop-color:#F59E0B" stop-opacity="0.2"/>
+        </radialGradient>
+    </defs>
+
+    <!-- Background - vibrant earth tones -->
+    <rect width="100%" height="100%" fill="url(#bg-gradient)"/>
+
+    <!-- Decorative border with traditional pattern -->
+    <rect x="10" y="10" width="380" height="380" fill="url(#kente-pattern)" opacity="0.2" rx="5"/>
+
+    <!-- Main composition -->
+    <g id="griots-scene">
+        <!-- Spotlight/circle of focus -->
+        <circle cx="200" cy="200" r="140" fill="url(#spotlight)"/>
+
+        <!-- Background figures (abstract musicians) -->
+        <g id="background-musicians" opacity="0.6">
+            <!-- Left figure -->
+            <ellipse cx="80" cy="220" rx="35" ry="55" fill="#D97706" stroke="#92400E" stroke-width="2"/>
+            <circle cx="80" cy="180" r="25" fill="#B45309"/>
+            <!-- Kora suggestion -->
+            <ellipse cx="70" cy="250" rx="15" ry="30" fill="#78350F" stroke="#451A03" stroke-width="2"/>
+
+            <!-- Right figure -->
+            <ellipse cx="320" cy="220" rx="35" ry="55" fill="#DC2626" stroke="#7F1D1D" stroke-width="2"/>
+            <circle cx="320" cy="180" r="25" fill="#991B1B"/>
+            <!-- Drum suggestion -->
+            <ellipse cx="310" cy="260" rx="20" ry="25" fill="#78350F" stroke="#451A03" stroke-width="2"/>
+        </g>
+
+        <!-- Central griot figure (main focus) -->
+        <g id="main-griot">
+            <!-- Body - geometric abstraction -->
+            <path d="M 200,250 L 170,320 L 230,320 Z" fill="#F59E0B" stroke="#92400E" stroke-width="3"/>
+
+            <!-- Torso decoration (textile patterns) -->
+            <rect x="175" y="250" width="50" height="50" fill="#DC2626" opacity="0.7"/>
+            <path d="M 180,260 L 220,260 M 180,270 L 220,270 M 180,280 L 220,280" stroke="#FBBF24" stroke-width="2"/>
+
+            <!-- Head - stylized -->
+            <circle cx="200" cy="200" r="40" fill="#B45309" stroke="#78350F" stroke-width="3"/>
+
+            <!-- Facial features (simplified) -->
+            <ellipse cx="190" cy="195" rx="5" ry="8" fill="#451A03"/>
+            <ellipse cx="210" cy="195" rx="5" ry="8" fill="#451A03"/>
+            <path d="M 190,210 Q 200,218 210,210" fill="none" stroke="#451A03" stroke-width="3"/>
+
+            <!-- Headdress/hat (traditional element) -->
+            <ellipse cx="200" cy="165" rx="45" ry="20" fill="#DC2626" stroke="#7F1D1D" stroke-width="2"/>
+            <rect x="180" y="155" width="40" height="10" fill="#F59E0B"/>
+
+            <!-- Modern microphone -->
+            <g id="microphone">
+                <line x1="150" y1="230" x2="130" y2="210" stroke="#505050" stroke-width="3"/>
+                <circle cx="125" cy="205" r="8" fill="#696969" stroke="#333" stroke-width="2"/>
+                <ellipse cx="125" cy="205" rx="6" ry="4" fill="#C0C0C0"/>
+            </g>
+
+            <!-- Guitar (modern instrument) -->
+            <g id="guitar">
+                <!-- Body -->
+                <ellipse cx="240" cy="260" rx="25" ry="35" fill="#8B4513" stroke="#3E2723" stroke-width="2"/>
+                <ellipse cx="240" cy="260" rx="15" ry="20" fill="#CD853F"/>
+
+                <!-- Neck -->
+                <rect x="238" y="225" width="4" height="40" fill="#654321"/>
+
+                <!-- Strings -->
+                <line x1="240" y1="230" x2="240" y2="285" stroke="#D4AF37" stroke-width="0.5"/>
+                <line x1="238" y1="230" x2="238" y2="285" stroke="#D4AF37" stroke-width="0.5"/>
+                <line x1="242" y1="230" x2="242" y2="285" stroke="#D4AF37" stroke-width="0.5"/>
+            </g>
+
+            <!-- Arms reaching instruments -->
+            <path d="M 170,250 Q 140,240 130,230" fill="none" stroke="#B45309" stroke-width="8" stroke-linecap="round"/>
+            <path d="M 230,250 Q 250,250 250,260" fill="none" stroke="#B45309" stroke-width="8" stroke-linecap="round"/>
+
+            <!-- Hands -->
+            <circle cx="130" cy="230" r="8" fill="#92400E"/>
+            <circle cx="250" cy="260" r="8" fill="#92400E"/>
+        </g>
+
+        <!-- Sound waves/music notation (geometric abstraction) -->
+        <g id="sound-waves" stroke="#FBBF24" stroke-width="2" fill="none" opacity="0.7">
+            <path d="M 100,150 Q 120,140 140,150"/>
+            <path d="M 260,150 Q 280,140 300,150"/>
+            <circle cx="200" cy="120" r="5" fill="#FBBF24"/>
+            <circle cx="220" cy="110" r="4" fill="#F59E0B"/>
+            <circle cx="180" cy="110" r="4" fill="#F59E0B"/>
+        </g>
+
+        <!-- Decorative geometric elements (Dakar School style) -->
+        <g id="geometric-decoration">
+            <!-- Triangular motifs -->
+            <path d="M 60,100 L 50,120 L 70,120 Z" fill="#DC2626" opacity="0.6"/>
+            <path d="M 340,100 L 330,120 L 350,120 Z" fill="#F59E0B" opacity="0.6"/>
+
+            <!-- Circular patterns -->
+            <circle cx="80" cy="350" r="15" fill="none" stroke="#FBBF24" stroke-width="2"/>
+            <circle cx="320" cy="350" r="15" fill="none" stroke="#DC2626" stroke-width="2"/>
+
+            <!-- Lines/rhythm -->
+            <line x1="50" y1="280" x2="70" y2="300" stroke="#F59E0B" stroke-width="3"/>
+            <line x1="330" y1="280" x2="350" y2="300" stroke="#DC2626" stroke-width="3"/>
+        </g>
+
+        <!-- Traditional symbols integrated with modern -->
+        <g id="traditional-symbols" opacity="0.5">
+            <!-- Adinkra-style symbols -->
+            <path d="M 200,340 L 210,350 L 200,360 L 190,350 Z" fill="none" stroke="#92400E" stroke-width="2"/>
+            <circle cx="200" cy="350" r="5" fill="#B45309"/>
+        </g>
+    </g>
+
+    <!-- Title and Info -->
+    <text x="200" y="430" text-anchor="middle" fill="white" font-family="Georgia, serif" font-size="32" font-weight="bold">
+    Les Griots Modernes
+    </text>
+    <text x="200" y="462" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="18" opacity="0.95">
+    Moussa Sène Absa • Sénégal
+    </text>
+    <text x="200" y="488" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" opacity="0.8" font-style="italic">
+    (École de Dakar • Acrylique)
+    </text>
+</svg>

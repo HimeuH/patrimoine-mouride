@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Prevent search engines from indexing service worker files
+Disallow: /sw.js
+Disallow: /workbox-*.js
+
+Sitemap: /sitemap.xml
+

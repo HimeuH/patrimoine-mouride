@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="senufo-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3D251E"/>
+      <stop offset="100%" style="stop-color:#1C1917"/>
+    </linearGradient>
+    <radialGradient id="wood-dark">
+      <stop offset="0%" style="stop-color:#44200F"/>
+      <stop offset="100%" style="stop-color:#1C0A00"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Dark background -->
+  <rect width="100%" height="100%" fill="url(#senufo-bg)"/>
+  
+  <!-- Senufo Mask - Buffalo/antelope with horns -->
+  <g id="senufo-mask">
+    <!-- Horns extending upward (characteristic feature) -->
+    <g id="horns">
+      <!-- Left horn -->
+      <path d="M140,120 Q120,80 110,40 L120,35 Q135,75 155,115 Z" 
+            fill="#582010" stroke="#1C1917" stroke-width="2"/>
+      <path d="M115,60 Q112,55 110,50" stroke="#000" stroke-width="1.5" fill="none"/>
+      
+      <!-- Right horn -->
+      <path d="M260,120 Q280,80 290,40 L280,35 Q265,75 245,115 Z" 
+            fill="#582010" stroke="#1C1917" stroke-width="2"/>
+      <path d="M285,60 Q288,55 290,50" stroke="#000" stroke-width="1.5" fill="none"/>
+      
+      <!-- Center crest/decoration between horns -->
+      <ellipse cx="200" cy="90" rx="25" ry="40" fill="#A0522D" 
+               stroke="#1C1917" stroke-width="2"/>
+      <circle cx="200" cy="75" r="8" fill="#DC2626"/>
+    </g>
+    
+    <!-- Main face - elongated with buffalo/antelope features -->
+    <ellipse cx="200" cy="250" rx="80" ry="140" fill="url(#wood-dark)" 
+             stroke="#1C1917" stroke-width="3"/>
+    
+    <!-- Forehead ridge -->
+    <path d="M150,150 Q200,140 250,150" stroke="#000" stroke-width="3" fill="none"/>
+    
+    <!-- Eyes - small, pierced style -->
+    <g id="eyes">
+      <!-- Eye sockets -->
+      <ellipse cx="170" cy="220" rx="12" ry="20" fill="#000"/>
+      <ellipse cx="230" cy="220" rx="12" ry="20" fill="#000"/>
+      
+      <!-- Small white highlights -->
+      <ellipse cx="172" cy="215" rx="4" ry="6" fill="#FFF" opacity="0.3"/>
+      <ellipse cx="232" cy="215" rx="4" ry="6" fill="#FFF" opacity="0.3"/>
+    </g>
+    
+    <!-- Long snout/nose (animal-like) -->
+    <path d="M200,240 L200,320 Q200,330 195,335 L205,335 Q200,330 200,320 Z" 
+          fill="#582010" stroke="#1C1917" stroke-width="2"/>
+    
+    <!-- Nostrils -->
+    <ellipse cx="190" cy="330" rx="6" ry="8" fill="#000"/>
+    <ellipse cx="210" cy="330" rx="6" ry="8" fill="#000"/>
+    
+    <!-- Mouth opening (small) -->
+    <ellipse cx="200" cy="355" rx="15" ry="10" fill="#000" 
+             stroke="#1C1917" stroke-width="1.5"/>
+    
+    <!-- Decorative scarification marks on cheeks -->
+    <g id="scarifications">
+      <!-- Left cheek -->
+      <line x1="145" y1="240" x2="160" y2="245" stroke="#000" stroke-width="2"/>
+      <line x1="140" y1="255" x2="155" y2="260" stroke="#000" stroke-width="2"/>
+      <line x1="135" y1="270" x2="150" y2="275" stroke="#000" stroke-width="2"/>
+      
+      <!-- Right cheek -->
+      <line x1="255" y1="240" x2="240" y2="245" stroke="#000" stroke-width="2"/>
+      <line x1="260" y1="255" x2="245" y2="260" stroke="#000" stroke-width="2"/>
+      <line x1="265" y1="270" x2="250" y2="275" stroke="#000" stroke-width="2"/>
+    </g>
+    
+    <!-- Beard/chin decoration -->
+    <path d="M175,375 L180,390 L185,380 L190,395 L195,385 L200,400 L205,385 L210,395 L215,380 L220,390 L225,375" 
+          stroke="#A0522D" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Geometric patterns (Senufo characteristic) -->
+  <g id="geometric-patterns" opacity="0.7">
+    <!-- Diamond patterns on sides -->
+    <path d="M110,250 L120,260 L110,270 L100,260 Z" fill="#DC2626"/>
+    <path d="M290,250 L300,260 L290,270 L280,260 Z" fill="#DC2626"/>
+    
+    <!-- Small circles -->
+    <circle cx="120" cy="300" r="5" fill="#FFF" opacity="0.6"/>
+    <circle cx="280" cy="300" r="5" fill="#FFF" opacity="0.6"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="440" text-anchor="middle" fill="white" 
+        font-family="Georgia, serif" font-size="32" font-weight="bold">
+    Masque Senufo
+  </text>
+  <text x="200" y="470" text-anchor="middle" fill="white" 
+        font-family="Arial, sans-serif" font-size="18" opacity="0.95">
+    Côte d'Ivoire • XXe siècle
+  </text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+    <defs>
+        <linearGradient id="rockGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#E8C49C"/>
+            <stop offset="100%" style="stop-color:#D2B48C"/>
+        </linearGradient>
+        <filter id="ancientEffect" x="0%" y="0%" width="100%" height="100%">
+            <feTurbulence baseFrequency="0.3" numOctaves="3" result="noise"/>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="2"/>
+        </filter>
+    </defs>
+
+    <!-- Rock surface background -->
+    <rect width="400" height="500" fill="url(#rockGrad)"/>
+
+    <!-- Rock texture -->
+    <rect width="400" height="500" fill="#A0522D" opacity="0.1" filter="url(#ancientEffect)"/>
+
+    <!-- Cave/rock painting area -->
+    <ellipse cx="200" cy="250" rx="180" ry="200" fill="#D2B48C" opacity="0.8"/>
+
+    <!-- Human figures (hunters) -->
+    <g stroke="#8B4513" stroke-width="3" fill="none">
+        <!-- Hunter 1 -->
+        <circle cx="120" cy="200" r="8" stroke-width="2"/>
+        <line x1="120" y1="208" x2="120" y2="240"/>
+        <line x1="120" y1="220" x2="105" y2="210"/>
+        <line x1="120" y1="220" x2="135" y2="215"/>
+        <line x1="120" y1="240" x2="110" y2="260"/>
+        <line x1="120" y1="240" x2="130" y2="260"/>
+        <!-- Bow -->
+        <path d="M 100 210 Q 95 205 100 200"/>
+        <!-- Arrow -->
+        <line x1="100" y1="205" x2="160" y2="190"/>
+
+        <!-- Hunter 2 -->
+        <circle cx="180" cy="220" r="8" stroke-width="2"/>
+        <line x1="180" y1="228" x2="180" y2="260"/>
+        <line x1="180" y1="240" x2="165" y2="230"/>
+        <line x1="180" y1="240" x2="195" y2="235"/>
+        <line x1="180" y1="260" x2="170" y2="280"/>
+        <line x1="180" y1="260" x2="190" y2="280"/>
+        <!-- Spear -->
+        <line x1="195" y1="235" x2="220" y2="220"/>
+
+        <!-- Hunter 3 -->
+        <circle cx="250" cy="210" r="8" stroke-width="2"/>
+        <line x1="250" y1="218" x2="250" y2="250"/>
+        <line x1="250" y1="230" x2="235" y2="220"/>
+        <line x1="250" y1="230" x2="265" y2="225"/>
+        <line x1="250" y1="250" x2="240" y2="270"/>
+        <line x1="250" y1="250" x2="260" y2="270"/>
+    </g>
+
+    <!-- Animals being hunted -->
+    <g stroke="#A0522D" stroke-width="4" fill="none">
+        <!-- Antelope -->
+        <ellipse cx="300" cy="240" rx="25" ry="15"/>
+        <circle cx="290" cy="235" r="6"/>
+        <line x1="285" y1="230" x2="280" y2="225"/>
+        <line x1="295" y1="230" x2="300" y2="225"/>
+        <line x1="275" y1="250" x2="275" y2="270"/>
+        <line x1="285" y1="250" x2="285" y2="270"/>
+        <line x1="315" y1="250" x2="315" y2="270"/>
+        <line x1="325" y1="250" x2="325" y2="270"/>
+
+        <!-- Giraffe (simplified) -->
+        <ellipse cx="320" cy="300" rx="20" ry="12"/>
+        <line x1="320" y1="288" x2="320" y2="250"/>
+        <circle cx="320" cy="245" r="8"/>
+        <line x1="310" y1="312" x2="310" y2="330"/>
+        <line x1="320" y1="312" x2="320" y2="330"/>
+        <line x1="330" y1="312" x2="330" y2="330"/>
+    </g>
+
+    <!-- Geometric patterns and symbols -->
+    <g stroke="#8B4513" stroke-width="2" fill="#8B4513" opacity="0.6">
+        <circle cx="80" cy="160" r="4"/>
+        <circle cx="90" cy="150" r="3"/>
+        <circle cx="350" cy="180" r="4"/>
+        <circle cx="360" cy="170" r="3"/>
+
+        <!-- Dots and marks -->
+        <circle cx="150" cy="320" r="2"/>
+        <circle cx="160" cy="325" r="2"/>
+        <circle cx="170" cy="320" r="2"/>
+        <circle cx="250" cy="340" r="2"/>
+        <circle cx="260" cy="345" r="2"/>
+    </g>
+
+    <!-- Handprints -->
+    <g fill="#A0522D" opacity="0.5">
+        <circle cx="100" cy="350" r="15"/>
+        <circle cx="95" cy="340" r="4"/>
+        <circle cx="100" cy="338" r="4"/>
+        <circle cx="105" cy="340" r="4"/>
+        <circle cx="110" cy="342" r="4"/>
+
+        <circle cx="320" cy="380" r="15"/>
+        <circle cx="315" cy="370" r="4"/>
+        <circle cx="320" cy="368" r="4"/>
+        <circle cx="325" cy="370" r="4"/>
+        <circle cx="330" cy="372" r="4"/>
+    </g>
+
+    <!-- Title -->
+    <text x="200" y="460" text-anchor="middle" fill="#8B4513" font-size="16" font-weight="bold" font-family="serif">Peinture Rupestre</text>
+    <text x="200" y="480" text-anchor="middle" fill="#A0522D" font-size="12" font-family="serif">Tassili n'Ajjer - 4000 AEC</text>
+</svg>

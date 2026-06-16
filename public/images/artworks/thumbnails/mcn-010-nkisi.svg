@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="nkisi-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#696969"/>
+      <stop offset="100%" style="stop-color:#2F4F4F"/>
+    </linearGradient>
+    <radialGradient id="figure-wood">
+      <stop offset="0%" style="stop-color:#4A4A4A"/>
+      <stop offset="100%" style="stop-color:#1C1917"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Dark background -->
+  <rect width="100%" height="100%" fill="url(#nkisi-bg)"/>
+  
+  <!-- Nkisi Nkondi Power Figure - Congo -->
+  <g id="nkisi-figure">
+    <!-- Head -->
+    <ellipse cx="200" cy="140" rx="40" ry="45" fill="#582010" 
+             stroke="#1C1917" stroke-width="2"/>
+    
+    <!-- Face features - intense, powerful expression -->
+    <g id="face">
+      <!-- Wide eyes -->
+      <ellipse cx="185" cy="135" rx="8" ry="12" fill="#FFF"/>
+      <circle cx="185" cy="137" r="5" fill="#000"/>
+      
+      <ellipse cx="215" cy="135" rx="8" ry="12" fill="#FFF"/>
+      <circle cx="215" cy="137" r="5" fill="#000"/>
+      
+      <!-- Nose -->
+      <path d="M200,140 L195,155 L205,155 Z" fill="#44200F" 
+            stroke="#1C1917" stroke-width="1"/>
+      
+      <!-- Mouth - open, showing teeth (aggressive/powerful) -->
+      <ellipse cx="200" cy="165" rx="18" ry="10" fill="#1C1917"/>
+      <rect x="188" y="162" width="3" height="6" fill="#FFF"/>
+      <rect x="193" y="162" width="3" height="6" fill="#FFF"/>
+      <rect x="204" y="162" width="3" height="6" fill="#FFF"/>
+      <rect x="209" y="162" width="3" height="6" fill="#FFF"/>
+    </g>
+    
+    <!-- Headdress/hair -->
+    <ellipse cx="200" cy="110" rx="45" ry="25" fill="#1C1917" 
+             stroke="#000" stroke-width="2"/>
+    
+    <!-- Neck -->
+    <rect x="185" y="180" width="30" height="20" fill="#582010" 
+          stroke="#1C1917" stroke-width="2"/>
+    
+    <!-- Torso - upright, powerful stance -->
+    <rect x="160" y="200" width="80" height="140" rx="10" 
+          fill="url(#figure-wood)" stroke="#1C1917" stroke-width="2"/>
+    
+    <!-- Medicine bundle/cavity in belly (characteristic feature) -->
+    <circle cx="200" cy="270" r="25" fill="#582010" 
+            stroke="#1C1917" stroke-width="2"/>
+    <circle cx="200" cy="270" r="18" fill="#8B4513"/>
+    <circle cx="200" cy="270" r="10" fill="#1C1917"/>
+    
+    <!-- NAILS AND BLADES - the most characteristic feature -->
+    <g id="nails-blades">
+      <!-- Metal nails driven into the figure -->
+      <line x1="170" y1="220" x2="155" y2="215" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="155" cy="215" r="3" fill="#A9A9A9"/>
+      
+      <line x1="230" y1="225" x2="245" y2="220" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="245" cy="220" r="3" fill="#A9A9A9"/>
+      
+      <line x1="175" y1="250" x2="160" y2="250" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="160" cy="250" r="3" fill="#A9A9A9"/>
+      
+      <line x1="225" y1="255" x2="240" y2="255" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="240" cy="255" r="3" fill="#A9A9A9"/>
+      
+      <line x1="180" y1="290" x2="165" y2="295" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="165" cy="295" r="3" fill="#A9A9A9"/>
+      
+      <line x1="220" y1="295" x2="235" y2="300" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="235" cy="300" r="3" fill="#A9A9A9"/>
+      
+      <line x1="190" y1="315" x2="180" y2="325" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="180" cy="325" r="3" fill="#A9A9A9"/>
+      
+      <line x1="210" y1="320" x2="220" y2="330" stroke="#C0C0C0" stroke-width="3"/>
+      <circle cx="220" cy="330" r="3" fill="#A9A9A9"/>
+      
+      <!-- Blades/larger metal pieces -->
+      <rect x="148" y="270" width="4" height="25" fill="#B0B0B0" 
+            stroke="#808080" stroke-width="1" transform="rotate(-15 150 282)"/>
+      <rect x="248" y="275" width="4" height="25" fill="#B0B0B0" 
+            stroke="#808080" stroke-width="1" transform="rotate(15 250 287)"/>
+    </g>
+    
+    <!-- Arms - bent, hands on hips (power stance) -->
+    <g id="left-arm">
+      <rect x="130" y="210" width="30" height="18" rx="9" fill="#582010" 
+            stroke="#1C1917" stroke-width="2"/>
+      <rect x="120" y="228" width="25" height="60" rx="12" fill="#582010" 
+            stroke="#1C1917" stroke-width="2"/>
+      <!-- Hand on hip -->
+      <ellipse cx="132" cy="290" rx="12" ry="18" fill="#582010" 
+               stroke="#1C1917" stroke-width="2"/>
+      <!-- Nail in arm -->
+      <line x1="130" y1="250" x2="115" y2="250" stroke="#C0C0C0" stroke-width="2"/>
+      <circle cx="115" cy="250" r="2" fill="#A9A9A9"/>
+    </g>
+    
+    <g id="right-arm">
+      <rect x="240" y="210" width="30" height="18" rx="9" fill="#582010" 
+            stroke="#1C1917" stroke-width="2"/>
+      <rect x="255" y="228" width="25" height="60" rx="12" fill="#582010" 
+            stroke="#1C1917" stroke-width="2"/>
+      <!-- Hand on hip -->
+      <ellipse cx="268" cy="290" rx="12" ry="18" fill="#582010" 
+               stroke="#1C1917" stroke-width="2"/>
+      <!-- Nail in arm -->
+      <line x1="270" y1="255" x2="285" y2="255" stroke="#C0C0C0" stroke-width="2"/>
+      <circle cx="285" cy="255" r="2" fill="#A9A9A9"/>
+    </g>
+    
+    <!-- Legs - strong stance -->
+    <rect x="170" y="340" width="25" height="50" rx="12" fill="#582010" 
+          stroke="#1C1917" stroke-width="2"/>
+    <rect x="205" y="340" width="25" height="50" rx="12" fill="#582010" 
+          stroke="#1C1917" stroke-width="2"/>
+    
+    <!-- Feet/base -->
+    <ellipse cx="182" cy="395" rx="18" ry="10" fill="#1C1917" 
+             stroke="#000" stroke-width="2"/>
+    <ellipse cx="218" cy="395" rx="18" ry="10" fill="#1C1917" 
+             stroke="#000" stroke-width="2"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="440" text-anchor="middle" fill="white" 
+        font-family="Georgia, serif" font-size="30" font-weight="bold">
+    Nkisi Nkondi
+  </text>
+  <text x="200" y="470" text-anchor="middle" fill="white" 
+        font-family="Arial, sans-serif" font-size="18" opacity="0.95">
+    RD Congo • Kongo • XIXe-XXe s.
+  </text>
+</svg>
